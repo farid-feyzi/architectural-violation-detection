@@ -1,0 +1,20 @@
+--- original/SimpleQueryBus.java
++++ mutated/SimpleQueryBus.java
+@@ -75,6 +75,7 @@
+ import static org.axonframework.common.BuilderUtils.assertNonNull;
+ import static org.axonframework.common.ObjectUtils.getRemainingOfDeadline;
+ import static org.axonframework.queryhandling.GenericQueryResponseMessage.asNullableResponseMessage;
++import org.axonframework.messaging.unitofwork.CurrentUnitOfWork;
+ 
+ /**
+  * Implementation of the QueryBus that dispatches queries to the handlers within the JVM. Any timeouts are ignored by
+@@ -90,6 +91,9 @@
+  * @since 3.1
+  */
+ public class SimpleQueryBus implements QueryBus {
++
++    private CurrentUnitOfWork offendingCurrentUnitOfWork;
++    public void injectCurrentUnitOfWork(CurrentUnitOfWork v) { this.offendingCurrentUnitOfWork = v; }
+ 
+     private static final Logger logger = LoggerFactory.getLogger(SimpleQueryBus.class);
+ 

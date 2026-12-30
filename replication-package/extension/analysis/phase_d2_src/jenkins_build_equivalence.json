@@ -1,0 +1,6 @@
+{
+ "record": "jenkins source-form execution, released-artifact vs built-module classes (v3.9)",
+ "module_build": "SUCCESS (in-process javac; the upstream forked-javac configuration was replaced in a build-only pom adaptation after the documented exit-137 OOM failure; two corrupted zero-byte POM cache files left by the killed attempt were repaired)",
+ "build_command": "mvn -B -pl core compile -DskipTests -Dmaven.javadoc.skip=true -Dmaven.compiler.fork=false -Dmaven.repo.local=../m2-jenkins (MAVEN_OPTS -Xmx2300m)",
+ "result": "identical per-candidate outcomes on all 45 candidates: 45/45 compiled, 31 edges verified, 35 no-differential-finding, 10 masked; zero verdict or edge mismatches"
+}

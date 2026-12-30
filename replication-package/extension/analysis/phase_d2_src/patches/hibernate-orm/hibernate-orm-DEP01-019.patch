@@ -1,0 +1,20 @@
+--- original/EntityKey.java
++++ mutated/EntityKey.java
+@@ -16,6 +16,7 @@
+ import org.hibernate.pretty.MessageHelper;
+ 
+ import org.checkerframework.checker.nullness.qual.Nullable;
++import org.hibernate.event.spi.EventSource;
+ 
+ /**
+  * Uniquely identifies of an entity instance in a particular Session by identifier.
+@@ -31,6 +32,9 @@
+  * @author Sanne Grinovero
+  */
+ public final class EntityKey implements Serializable {
++
++    private EventSource offendingEventSource;
++    public void injectEventSource(EventSource v) { this.offendingEventSource = v; }
+ 
+ 	private final Object identifier;
+ 	private final int hashCode;

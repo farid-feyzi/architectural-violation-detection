@@ -1,0 +1,18 @@
+--- original/ClientModel.java
++++ mutated/ClientModel.java
+@@ -24,12 +24,15 @@
+ import org.keycloak.common.util.ObjectUtil;
+ import org.keycloak.provider.ProviderEvent;
+ import org.keycloak.provider.ProviderEventManager;
++import org.keycloak.provider.Provider;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public interface ClientModel extends ClientScopeModel, RoleContainerModel,  ProtocolMapperContainerModel, ScopeContainerModel {
++
++    void injectProvider(Provider v);
+ 
+     // COMMON ATTRIBUTES
+ 

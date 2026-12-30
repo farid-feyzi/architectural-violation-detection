@@ -1,0 +1,20 @@
+--- original/jenkins-DEP03-029
++++ mutated/jenkins-DEP03-029
+@@ -75,6 +75,7 @@
+ import org.kohsuke.stapler.QueryParameter;
+ import org.kohsuke.stapler.StaplerRequest;
+ import org.springframework.security.core.Authentication;
++import hudson.FilePath;
+ 
+ /**
+  * Triggers builds of other projects.
+@@ -94,6 +95,9 @@
+  * @author Kohsuke Kawaguchi
+  */
+ public class BuildTrigger extends Recorder implements DependencyDeclarer {
++
++    private FilePath offendingFilePath;
++    public void injectFilePath(FilePath v) { this.offendingFilePath = v; }
+ 
+     /**
+      * Comma-separated list of other projects to be scheduled.

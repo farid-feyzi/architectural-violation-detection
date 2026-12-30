@@ -1,0 +1,20 @@
+--- original/SubscribingEventProcessor.java
++++ mutated/SubscribingEventProcessor.java
+@@ -36,6 +36,7 @@
+ import javax.annotation.Nonnull;
+ 
+ import static org.axonframework.common.BuilderUtils.assertNonNull;
++import org.axonframework.config.Configuration;
+ 
+ /**
+  * Event processor implementation that {@link EventBus#subscribe(Consumer) subscribes} to the {@link EventBus} for
+@@ -49,6 +50,9 @@
+  */
+ public class SubscribingEventProcessor extends AbstractEventProcessor implements Lifecycle {
+ 
++    private Configuration offendingConfiguration;
++    public void injectConfiguration(Configuration v) { this.offendingConfiguration = v; }
++
+     private final SubscribableMessageSource<? extends EventMessage<?>> messageSource;
+     private final EventProcessingStrategy processingStrategy;
+     private final TransactionManager transactionManager;

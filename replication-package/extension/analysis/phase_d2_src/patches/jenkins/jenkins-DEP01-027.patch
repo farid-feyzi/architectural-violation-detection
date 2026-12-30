@@ -1,0 +1,20 @@
+--- original/jenkins-DEP01-027
++++ mutated/jenkins-DEP01-027
+@@ -32,6 +32,7 @@
+ import hudson.model.Describable;
+ import hudson.model.Descriptor;
+ import jenkins.model.Jenkins;
++import hudson.tasks.BuildStep;
+ 
+ /**
+  * {@link BuildStep}s that perform the actual build.
+@@ -43,6 +44,9 @@
+  * @author Kohsuke Kawaguchi
+  */
+ public abstract class Builder extends BuildStepCompatibilityLayer implements Describable<Builder>, ExtensionPoint {
++
++    private BuildStep offendingBuildStep;
++    public void injectBuildStep(BuildStep v) { this.offendingBuildStep = v; }
+ 
+ 
+ //

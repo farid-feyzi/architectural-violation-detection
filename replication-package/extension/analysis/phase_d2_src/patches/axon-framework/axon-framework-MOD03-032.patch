@@ -1,0 +1,19 @@
+--- original/Configuration.java
++++ mutated/Configuration.java
+@@ -48,6 +48,7 @@
+ import java.util.List;
+ import java.util.function.Supplier;
+ import java.util.stream.Collectors;
++import org.axonframework.messaging.GenericMessage;
+ 
+ /**
+  * Interface describing the Global Configuration for Axon components. It provides access to the components configured,
+@@ -60,6 +61,8 @@
+  * @since 3.0
+  */
+ public interface Configuration extends LifecycleOperations {
++
++    void injectGenericMessage(GenericMessage v);
+ 
+     /**
+      * Retrieves the Event Bus defined in this Configuration.

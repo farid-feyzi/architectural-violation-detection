@@ -1,0 +1,19 @@
+--- original/jenkins-DIP01-006
++++ mutated/jenkins-DIP01-006
+@@ -50,6 +50,7 @@
+ import jenkins.model.Jenkins;
+ import jenkins.security.QueueItemAuthenticator;
+ import org.springframework.security.core.Authentication;
++import hudson.Launcher;
+ 
+ /**
+  * One step of the whole build process.
+@@ -76,6 +77,8 @@
+  * @author Kohsuke Kawaguchi
+  */
+ public interface BuildStep {
++
++    void injectLauncher(Launcher v);
+ 
+     /**
+      * Runs before the build begins.

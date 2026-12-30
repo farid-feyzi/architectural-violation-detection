@@ -1,0 +1,20 @@
+--- original/jenkins-DIP01-038
++++ mutated/jenkins-DIP01-038
+@@ -66,6 +66,7 @@
+ import org.kohsuke.stapler.Stapler;
+ import org.kohsuke.stapler.StaplerRequest;
+ import org.kohsuke.stapler.StaplerResponse;
++import hudson.model.User;
+ 
+ /**
+  * Represents the result of the form field validation.
+@@ -118,6 +119,9 @@
+  * @since 1.294
+  */
+ public abstract class FormValidation extends IOException implements HttpResponse {
++
++    private User offendingUser;
++    public void injectUser(User v) { this.offendingUser = v; }
+     /* package */ static /* non-final for Groovy */ boolean APPLY_CONTENT_SECURITY_POLICY_HEADERS = SystemProperties.getBoolean(FormValidation.class.getName() + ".applyContentSecurityPolicyHeaders", true);
+     /**
+      * Indicates the kind of result.

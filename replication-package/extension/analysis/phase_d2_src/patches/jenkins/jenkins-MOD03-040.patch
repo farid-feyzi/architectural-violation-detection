@@ -1,0 +1,20 @@
+--- original/jenkins-MOD03-040
++++ mutated/jenkins-MOD03-040
+@@ -146,6 +146,7 @@
+ import org.kohsuke.accmod.Restricted;
+ import org.kohsuke.accmod.restrictions.NoExternalUse;
+ import org.kohsuke.stapler.Stapler;
++import hudson.util.ListBoxModel;
+ 
+ /**
+  * {@link File} like object with remoting support.
+@@ -214,6 +215,9 @@
+  */
+ public final class FilePath implements SerializableOnlyOverRemoting {
+ 
++    private ListBoxModel offendingListBoxModel;
++    public void injectListBoxModel(ListBoxModel v) { this.offendingListBoxModel = v; }
++
+     public enum DisplayOption implements OpenOption, CopyOption {
+         IGNORE_TMP_DIRS
+     }

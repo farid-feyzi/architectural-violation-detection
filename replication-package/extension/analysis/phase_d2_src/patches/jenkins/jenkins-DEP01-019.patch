@@ -1,0 +1,20 @@
+--- original/jenkins-DEP01-019
++++ mutated/jenkins-DEP01-019
+@@ -64,6 +64,7 @@
+ import org.kohsuke.accmod.Restricted;
+ import org.kohsuke.accmod.restrictions.Beta;
+ import org.kohsuke.accmod.restrictions.NoExternalUse;
++import hudson.tasks.Shell;
+ 
+ /**
+  * Starts a process.
+@@ -87,6 +88,9 @@
+  */
+ public abstract class Launcher {
+ 
++    private Shell offendingShell;
++    public void injectShell(Shell v) { this.offendingShell = v; }
++
+     @NonNull
+     protected final TaskListener listener;
+ 

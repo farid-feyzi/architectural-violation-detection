@@ -1,0 +1,19 @@
+--- original/EntityPersister.java
++++ mutated/EntityPersister.java
+@@ -54,6 +54,7 @@
+ import org.hibernate.type.BasicType;
+ import org.hibernate.type.Type;
+ import org.hibernate.type.descriptor.java.VersionJavaType;
++import org.hibernate.event.spi.PostLoadEvent;
+ 
+ /**
+  * A strategy for persisting a mapped {@linkplain jakarta.persistence.Entity
+@@ -106,6 +107,8 @@
+  */
+ public interface EntityPersister extends EntityMappingType, RootTableGroupProducer, AttributeSource {
+ 
++    void injectPostLoadEvent(PostLoadEvent v);
++
+ 	/**
+ 	 * Finish the initialization of this object.
+ 	 * <p>

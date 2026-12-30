@@ -1,0 +1,20 @@
+--- original/RealmManager.java
++++ mutated/RealmManager.java
+@@ -65,6 +65,7 @@
+ import java.util.Optional;
+ import org.keycloak.utils.ReservedCharValidator;
+ import org.keycloak.utils.StringUtil;
++import org.keycloak.models.UserModel;
+ 
+ /**
+  * Per request object
+@@ -73,6 +74,9 @@
+  * @version $Revision: 1 $
+  */
+ public class RealmManager {
++
++    private UserModel offendingUserModel;
++    public void injectUserModel(UserModel v) { this.offendingUserModel = v; }
+ 
+     protected KeycloakSession session;
+     protected RealmProvider model;

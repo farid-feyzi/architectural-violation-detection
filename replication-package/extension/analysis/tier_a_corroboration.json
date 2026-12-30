@@ -1,0 +1,196 @@
+{
+ "record": "per-detection constraint-corroboration status of the 14 Tier-A E3b-X detections (v4.0)",
+ "inputs": [
+  "e3b_operationalization_audit.tsv",
+  "independent_constraint_validation.json",
+  "e3b_d2_final.tsv"
+ ],
+ "method": "join of the delivered per-candidate audit with the independent two-agent constraint validation (two blind derivations from build-module structure, package documentation, and observed import facts); no engine was run, no record re-labeled",
+ "summary": {
+  "tier_a_detections": 14,
+  "under_independently_agreed_constraints": 4,
+  "under_contradicted_constraints": 10,
+  "contradiction_breakdown": {
+   "pair_permitted_deliberate_import": 7,
+   "no_defensible_basis": 3
+  },
+  "agreed_pairs": [
+   "axon-framework|org.axonframework.messaging|org.axonframework.modelling",
+   "axon-framework|org.axonframework.queryhandling|org.axonframework.modelling",
+   "keycloak|org.keycloak.representations|org.keycloak.authentication",
+   "keycloak|org.keycloak.representations|org.keycloak.models",
+   "keycloak|org.keycloak.representations|org.keycloak.provider",
+   "keycloak|org.keycloak.representations|org.keycloak.services"
+  ]
+ },
+ "interpretation": "The contradiction attaches to the PERMISSION of the module pair under the recorded researcher-operationalized constraint -- never to the existence of the engine-verified added edge (all 14 edges are engine-verified in both execution forms) and never to the detection mechanics. The tools correctly detected violations of the rules as operationalized; what the independent validation contradicts is the constraint itself. Accordingly, NONE of the ten is a tool false positive, and none is labeled one; they are detections under non-corroborated constraints.",
+ "distinction": "This two-agent build-structure validation is a computational corroboration layer; it is NOT the pre-registered three-assessor human contract validation, which remains designed and not executed, and no inter-rater agreement is claimed from it.",
+ "per_detection": [
+  {
+   "mutant": "keycloak-MOD01-007",
+   "system": "keycloak",
+   "pair": "org.keycloak.models|org.keycloak.services",
+   "tier_a_rules": "K-L1,K-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify models -> services as ALLOWED: server-spi KeycloakSession.java deliberately returns org.keycloak.services.clientpolicy.ClientPolicyManager; the recorded K-L1/K-D1 operationalization forbids a pair the build structure permits"
+   }
+  },
+  {
+   "mutant": "keycloak-LYR02-010",
+   "system": "keycloak",
+   "pair": "org.keycloak.models|org.keycloak.services",
+   "tier_a_rules": "K-L1,K-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify models -> services as ALLOWED: server-spi KeycloakSession.java deliberately returns org.keycloak.services.clientpolicy.ClientPolicyManager; the recorded K-L1/K-D1 operationalization forbids a pair the build structure permits"
+   }
+  },
+  {
+   "mutant": "keycloak-DEP02-020",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.services",
+   "tier_a_rules": "K-L2",
+   "tier_b_rule": "KB-1",
+   "tier_b_derived_outcome": "detected-b (KB-1; derived: new edge fires)",
+   "corroboration": "independently-agreed"
+  },
+  {
+   "mutant": "keycloak-DEP03-021",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.models",
+   "tier_a_rules": "K-L2",
+   "tier_b_rule": "KB-2",
+   "tier_b_derived_outcome": "detected-b (KB-2; derived: new edge fires)",
+   "corroboration": "independently-agreed"
+  },
+  {
+   "mutant": "keycloak-DEP03-029",
+   "system": "keycloak",
+   "pair": "org.keycloak.models|org.keycloak.services",
+   "tier_a_rules": "K-L1,K-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify models -> services as ALLOWED: server-spi KeycloakSession.java deliberately returns org.keycloak.services.clientpolicy.ClientPolicyManager; the recorded K-L1/K-D1 operationalization forbids a pair the build structure permits"
+   }
+  },
+  {
+   "mutant": "keycloak-MOD03-032",
+   "system": "keycloak",
+   "pair": "org.keycloak.models|org.keycloak.services",
+   "tier_a_rules": "K-L1,K-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify models -> services as ALLOWED: server-spi KeycloakSession.java deliberately returns org.keycloak.services.clientpolicy.ClientPolicyManager; the recorded K-L1/K-D1 operationalization forbids a pair the build structure permits"
+   }
+  },
+  {
+   "mutant": "keycloak-LYR02-042",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.services",
+   "tier_a_rules": "K-L2",
+   "tier_b_rule": "KB-1",
+   "tier_b_derived_outcome": "detected-b (KB-1; derived: new edge fires)",
+   "corroboration": "independently-agreed"
+  },
+  {
+   "mutant": "keycloak-DEP01-043",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.models",
+   "tier_a_rules": "K-L2",
+   "tier_b_rule": "KB-2",
+   "tier_b_derived_outcome": "detected-b (KB-2; derived: new edge fires)",
+   "corroboration": "independently-agreed"
+  },
+  {
+   "mutant": "axon-framework-LYR01-001",
+   "system": "axon-framework",
+   "pair": "org.axonframework.commandhandling|org.axonframework.eventhandling",
+   "tier_a_rules": "A-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "no-defensible-basis",
+    "detail": "no defensible basis for forbidding the pair (agent 1: unknown; agent 2: unknown/dead-import); the recorded A-D1 operationalization forbids a pair no build-structure or documentation basis supports"
+   }
+  },
+  {
+   "mutant": "axon-framework-LYR02-010",
+   "system": "axon-framework",
+   "pair": "org.axonframework.modelling|org.axonframework.commandhandling",
+   "tier_a_rules": "A-L2",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify modelling -> commandhandling as ALLOWED: modelling/command/Aggregate.java imports commandhandling (20-31 files); the recorded A-L2 operationalization forbids a permitted pair"
+   }
+  },
+  {
+   "mutant": "axon-framework-LYR01-017",
+   "system": "axon-framework",
+   "pair": "org.axonframework.commandhandling|org.axonframework.eventhandling",
+   "tier_a_rules": "A-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "no-defensible-basis",
+    "detail": "no defensible basis for forbidding the pair (agent 1: unknown; agent 2: unknown/dead-import); the recorded A-D1 operationalization forbids a pair no build-structure or documentation basis supports"
+   }
+  },
+  {
+   "mutant": "axon-framework-LYR02-026",
+   "system": "axon-framework",
+   "pair": "org.axonframework.modelling|org.axonframework.commandhandling",
+   "tier_a_rules": "A-L2",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify modelling -> commandhandling as ALLOWED: modelling/command/Aggregate.java imports commandhandling (20-31 files); the recorded A-L2 operationalization forbids a permitted pair"
+   }
+  },
+  {
+   "mutant": "axon-framework-LYR01-033",
+   "system": "axon-framework",
+   "pair": "org.axonframework.commandhandling|org.axonframework.eventhandling",
+   "tier_a_rules": "A-D1",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "no-defensible-basis",
+    "detail": "no defensible basis for forbidding the pair (agent 1: unknown; agent 2: unknown/dead-import); the recorded A-D1 operationalization forbids a pair no build-structure or documentation basis supports"
+   }
+  },
+  {
+   "mutant": "axon-framework-LYR02-042",
+   "system": "axon-framework",
+   "pair": "org.axonframework.modelling|org.axonframework.commandhandling",
+   "tier_a_rules": "A-L2",
+   "tier_b_rule": null,
+   "tier_b_derived_outcome": null,
+   "corroboration": "contradicted-by-build-structure-validation",
+   "contradiction": {
+    "class": "pair-permitted-deliberate-import",
+    "detail": "both agents classify modelling -> commandhandling as ALLOWED: modelling/command/Aggregate.java imports commandhandling (20-31 files); the recorded A-L2 operationalization forbids a permitted pair"
+   }
+  }
+ ]
+}

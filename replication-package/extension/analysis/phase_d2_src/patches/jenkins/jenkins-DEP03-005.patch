@@ -1,0 +1,20 @@
+--- original/jenkins-DEP03-005
++++ mutated/jenkins-DEP03-005
+@@ -41,6 +41,7 @@
+ import org.kohsuke.stapler.StaplerResponse;
+ import org.kohsuke.stapler.export.Exported;
+ import org.kohsuke.stapler.export.ExportedBean;
++import hudson.security.ACL;
+ 
+ /**
+  * {@link ModelObject} that can have additional {@link Action}s.
+@@ -49,6 +50,9 @@
+  */
+ @ExportedBean
+ public abstract class Actionable extends AbstractModelObject implements ModelObjectWithContextMenu {
++
++    private ACL offendingACL;
++    public void injectACL(ACL v) { this.offendingACL = v; }
+     /**
+      * Actions contributed to this model object.
+      *

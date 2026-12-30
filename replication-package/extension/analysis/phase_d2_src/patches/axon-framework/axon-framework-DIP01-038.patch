@@ -1,0 +1,20 @@
+--- original/TrackingEventProcessor.java
++++ mutated/TrackingEventProcessor.java
+@@ -71,6 +71,7 @@
+ import static org.axonframework.common.BuilderUtils.assertNonNull;
+ import static org.axonframework.common.ProcessUtils.executeWithRetry;
+ import static org.axonframework.common.io.IOUtils.closeQuietly;
++import org.axonframework.queryhandling.SimpleQueryBus;
+ 
+ /**
+  * EventProcessor implementation that tracks events from a {@link StreamableMessageSource}.
+@@ -92,6 +93,9 @@
+  * @since 3.0
+  */
+ public class TrackingEventProcessor extends AbstractEventProcessor implements StreamingEventProcessor, Lifecycle {
++
++    private SimpleQueryBus offendingSimpleQueryBus;
++    public void injectSimpleQueryBus(SimpleQueryBus v) { this.offendingSimpleQueryBus = v; }
+ 
+     private static final Logger logger = LoggerFactory.getLogger(TrackingEventProcessor.class);
+ 

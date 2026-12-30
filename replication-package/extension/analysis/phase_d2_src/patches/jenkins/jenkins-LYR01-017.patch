@@ -1,0 +1,20 @@
+--- original/jenkins-LYR01-017
++++ mutated/jenkins-LYR01-017
+@@ -37,6 +37,7 @@
+ import org.kohsuke.stapler.export.Exported;
+ import org.kohsuke.stapler.export.ExportedBean;
+ import org.kohsuke.stapler.export.Flavor;
++import hudson.ExtensionPoint;
+ 
+ /**
+  * Model object of dynamically filled list box.
+@@ -93,6 +94,9 @@
+  */
+ @ExportedBean
+ public class ListBoxModel extends ArrayList<ListBoxModel.Option> implements HttpResponse {
++
++    private ExtensionPoint offendingExtensionPoint;
++    public void injectExtensionPoint(ExtensionPoint v) { this.offendingExtensionPoint = v; }
+ 
+     @ExportedBean(defaultVisibility = 999)
+     public static final class Option {

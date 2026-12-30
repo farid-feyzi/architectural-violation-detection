@@ -1,0 +1,18 @@
+--- original/KeycloakTransaction.java
++++ mutated/KeycloakTransaction.java
+@@ -16,12 +16,15 @@
+  */
+ 
+ package org.keycloak.models;
++import org.keycloak.services.DefaultKeycloakSessionFactory;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public interface KeycloakTransaction {
++
++    void injectDefaultKeycloakSessionFactory(DefaultKeycloakSessionFactory v);
+     void begin();
+     void commit();
+     void rollback();

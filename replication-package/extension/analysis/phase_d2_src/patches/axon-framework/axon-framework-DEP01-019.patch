@@ -1,0 +1,19 @@
+--- original/CommandCallback.java
++++ mutated/CommandCallback.java
+@@ -17,6 +17,7 @@
+ package org.axonframework.commandhandling;
+ 
+ import javax.annotation.Nonnull;
++import org.axonframework.commandhandling.GenericCommandMessage;
+ 
+ /**
+  * Interface describing a callback that is invoked when command handler execution has finished.
+@@ -28,6 +29,8 @@
+  */
+ @FunctionalInterface
+ public interface CommandCallback<C, R> {
++
++    void injectGenericCommandMessage(GenericCommandMessage v);
+ 
+     /**
+      * Invoked when command handling execution is completed.

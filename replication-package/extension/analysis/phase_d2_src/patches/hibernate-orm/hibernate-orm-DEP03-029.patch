@@ -1,0 +1,19 @@
+--- original/Query.java
++++ mutated/Query.java
+@@ -38,6 +38,7 @@
+ import jakarta.persistence.Parameter;
+ import jakarta.persistence.TemporalType;
+ import jakarta.persistence.TypedQuery;
++import org.hibernate.engine.spi.SessionImplementor;
+ 
+ /**
+  * Within the context of an active {@linkplain org.hibernate.Session session},
+@@ -94,6 +95,8 @@
+ @Incubating
+ public interface Query<R> extends SelectionQuery<R>, MutationQuery, TypedQuery<R> {
+ 
++    void injectSessionImplementor(SessionImplementor v);
++
+ 	/**
+ 	 * Execute the query and return the query results as a {@link List}.
+ 	 * If the query contains multiple items in the selection list, then

@@ -1,0 +1,19 @@
+--- original/AccessToken.java
++++ mutated/AccessToken.java
+@@ -29,12 +29,16 @@
+ import java.util.HashSet;
+ import java.util.Map;
+ import java.util.Set;
++import org.keycloak.models.GroupModel;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public class AccessToken extends IDToken {
++
++    private GroupModel offendingGroupModel;
++    public void injectGroupModel(GroupModel v) { this.offendingGroupModel = v; }
+     public static class Access implements Serializable {
+         @JsonProperty("roles")
+         protected Set<String> roles;

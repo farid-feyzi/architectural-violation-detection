@@ -1,0 +1,19 @@
+--- original/KeycloakSession.java
++++ mutated/KeycloakSession.java
+@@ -27,6 +27,7 @@
+ import java.util.Map;
+ import java.util.Set;
+ import java.util.function.Function;
++import org.keycloak.provider.ProviderFactory;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+@@ -34,6 +35,8 @@
+  */
+ public interface KeycloakSession extends AutoCloseable {
+ 
++    void injectProviderFactory(ProviderFactory v);
++
+     KeycloakContext getContext();
+ 
+     KeycloakTransactionManager getTransactionManager();

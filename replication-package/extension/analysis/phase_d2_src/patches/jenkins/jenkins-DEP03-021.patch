@@ -1,0 +1,20 @@
+--- original/jenkins-DEP03-021
++++ mutated/jenkins-DEP03-021
+@@ -125,6 +125,7 @@
+ import org.kohsuke.stapler.export.Exported;
+ import org.kohsuke.stapler.interceptor.RequirePOST;
+ import org.kohsuke.stapler.verb.POST;
++import hudson.model.Result;
+ 
+ /**
+  * Base implementation of {@link Job}s that build software.
+@@ -136,6 +137,9 @@
+  */
+ @SuppressWarnings("rawtypes")
+ public abstract class AbstractProject<P extends AbstractProject<P, R>, R extends AbstractBuild<P, R>> extends Job<P, R> implements BuildableItem, LazyBuildMixIn.LazyLoadingJob<P, R>, ParameterizedJobMixIn.ParameterizedJob<P, R> {
++
++    private Result offendingResult;
++    public void injectResult(Result v) { this.offendingResult = v; }
+ 
+     /**
+      * {@link SCM} associated with the project.

@@ -1,0 +1,20 @@
+--- original/GenericMessage.java
++++ mutated/GenericMessage.java
+@@ -23,6 +23,7 @@
+ import org.axonframework.serialization.Serializer;
+ 
+ import java.util.Map;
++import org.axonframework.queryhandling.QueryGateway;
+ 
+ /**
+  * Generic implementation of a {@link Message} that contains the payload and metadata as unserialized values.
+@@ -34,6 +35,9 @@
+  * @since 2.0
+  */
+ public class GenericMessage<T> extends AbstractMessage<T> {
++
++    private QueryGateway offendingQueryGateway;
++    public void injectQueryGateway(QueryGateway v) { this.offendingQueryGateway = v; }
+ 
+     private static final long serialVersionUID = 7937214711724527316L;
+     private final MetaData metaData;

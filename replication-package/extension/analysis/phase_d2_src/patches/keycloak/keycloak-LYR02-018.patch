@@ -1,0 +1,17 @@
+--- original/Spi.java
++++ mutated/Spi.java
+@@ -16,11 +16,14 @@
+  */
+ 
+ package org.keycloak.provider;
++import org.keycloak.authentication.AuthenticationProcessor;
+ 
+ /**
+  * @author <a href="mailto:sthorger@redhat.com">Stian Thorgersen</a>
+  */
+ public interface Spi {
++
++    void injectAuthenticationProcessor(AuthenticationProcessor v);
+ 
+     boolean isInternal();
+     String getName();

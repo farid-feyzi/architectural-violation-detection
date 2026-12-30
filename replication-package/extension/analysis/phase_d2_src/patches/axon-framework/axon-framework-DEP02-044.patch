@@ -1,0 +1,19 @@
+--- original/Message.java
++++ mutated/Message.java
+@@ -23,6 +23,7 @@
+ import java.io.Serializable;
+ import java.util.Map;
+ import javax.annotation.Nonnull;
++import org.axonframework.commandhandling.SimpleCommandBus;
+ 
+ /**
+  * Representation of a Message, containing a Payload and MetaData. Typical examples of Messages are Commands, Events and
+@@ -38,6 +39,8 @@
+  * @since 2.0
+  */
+ public interface Message<T> extends Serializable {
++
++    void injectSimpleCommandBus(SimpleCommandBus v);
+ 
+     /**
+      * Returns the identifier of this message. Two messages with the same identifiers should be interpreted as different

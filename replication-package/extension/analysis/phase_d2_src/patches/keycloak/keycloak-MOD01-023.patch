@@ -1,0 +1,18 @@
+--- original/DefaultKeycloakSession.java
++++ mutated/DefaultKeycloakSession.java
+@@ -66,11 +66,15 @@
+ import java.util.function.Function;
+ import java.util.function.Supplier;
+ import java.util.stream.Collectors;
++import org.keycloak.services.managers.ClientSessionCode;
+ 
+ /**
+  * @author <a href="mailto:sthorger@redhat.com">Stian Thorgersen</a>
+  */
+ public abstract class DefaultKeycloakSession implements KeycloakSession {
++
++    private ClientSessionCode offendingClientSessionCode;
++    public void injectClientSessionCode(ClientSessionCode v) { this.offendingClientSessionCode = v; }
+ 
+     private final DefaultKeycloakSessionFactory factory;
+     private final Map<List<String>, Provider> providers = new HashMap<>();

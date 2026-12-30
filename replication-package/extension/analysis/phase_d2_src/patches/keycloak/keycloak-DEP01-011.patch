@@ -1,0 +1,18 @@
+--- original/RoleModel.java
++++ mutated/RoleModel.java
+@@ -21,12 +21,15 @@
+ import java.util.List;
+ import java.util.Map;
+ import java.util.stream.Stream;
++import org.keycloak.models.RealmModel;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public interface RoleModel {
++
++    void injectRealmModel(RealmModel v);
+ 
+     interface RoleNameChangeEvent extends ProviderEvent {
+         RealmModel getRealm();

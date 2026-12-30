@@ -1,0 +1,20 @@
+--- original/AbstractSharedSessionContract.java
++++ mutated/AbstractSharedSessionContract.java
+@@ -117,6 +117,7 @@
+ import static org.hibernate.internal.util.StringHelper.isEmpty;
+ import static org.hibernate.internal.util.StringHelper.isNotEmpty;
+ import static org.hibernate.jpa.internal.util.FlushModeTypeHelper.getFlushModeType;
++import org.hibernate.SessionFactory;
+ 
+ /**
+  * Base class for implementations of {@link org.hibernate.SharedSessionContract} and
+@@ -134,6 +135,9 @@
+  * @author Steve Ebersole
+  */
+ public abstract class AbstractSharedSessionContract implements SharedSessionContractImplementor {
++
++    private SessionFactory offendingSessionFactory;
++    public void injectSessionFactory(SessionFactory v) { this.offendingSessionFactory = v; }
+ 	private static final EntityManagerMessageLogger log = HEMLogging.messageLogger( SessionImpl.class );
+ 
+ 	private transient SessionFactoryImpl factory;

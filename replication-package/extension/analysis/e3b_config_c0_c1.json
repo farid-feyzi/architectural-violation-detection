@@ -1,0 +1,25 @@
+{
+"family": "E3b configuration family (C0 harness control; C1-generic frozen convention rules); declared before execution",
+"per_system": [
+  {"system": "keycloak", "artifact": "bytecode/keycloak-services-26.0.7.jar", "imported_classes": 1587,
+   "C0_empty_ruleset": {"rules": 0, "findings": 0},
+   "C1_generic": {"findings_per_rule": {"gen-g1": 0, "gen-g2": 0, "gen-g3": 0, "gen-g4": 0, "gen-g5": 0, "gen-g6": 0}, "total": 0, "vacuous_rules": {"gen-g1": 1, "gen-g2": 1, "gen-g3": 1, "gen-g4": 1, "gen-g5": 1, "gen-g6": 1}},
+   "pattern_census": {},
+   "classes_in_pattern_packages": 0},
+  {"system": "axon-framework", "artifact": "bytecode/axon-messaging-4.10.3.jar", "imported_classes": 787,
+   "C0_empty_ruleset": {"rules": 0, "findings": 0},
+   "C1_generic": {"findings_per_rule": {"gen-g1": 0, "gen-g2": 0, "gen-g3": 0, "gen-g4": 0, "gen-g5": 0, "gen-g6": 0}, "total": 0, "vacuous_rules": {"gen-g1": 1, "gen-g2": 1, "gen-g3": 1, "gen-g4": 1, "gen-g5": 1, "gen-g6": 1}},
+   "pattern_census": {},
+   "classes_in_pattern_packages": 0},
+  {"system": "jenkins", "artifact": "bytecode/jenkins-core-2.440.3.jar", "imported_classes": 2454,
+   "C0_empty_ruleset": {"rules": 0, "findings": 0},
+   "C1_generic": {"findings_per_rule": {"gen-g1": 0, "gen-g2": 0, "gen-g3": 0, "gen-g4": 0, "gen-g5": 0, "gen-g6": 0}, "total": 0, "vacuous_rules": {"gen-g1": 1, "gen-g2": 1, "gen-g3": 1, "gen-g4": 1, "gen-g5": 1}},
+   "pattern_census": {"dao": 5, "ui": 17},
+   "classes_in_pattern_packages": 22},
+  {"system": "hibernate-orm", "artifact": "bytecode/hibernate-core-6.4.4.Final.jar", "imported_classes": 6733,
+   "C0_empty_ruleset": {"rules": 0, "findings": 0},
+   "C1_generic": {"findings_per_rule": {"gen-g1": 0, "gen-g2": 0, "gen-g3": 0, "gen-g4": 5, "gen-g5": 0, "gen-g6": 0}, "total": 5, "vacuous_rules": {"gen-g1": 1, "gen-g3": 1, "gen-g6": 1}},
+   "pattern_census": {"domain": 132, "entity": 113, "service": 47},
+   "classes_in_pattern_packages": 292}
+]
+}

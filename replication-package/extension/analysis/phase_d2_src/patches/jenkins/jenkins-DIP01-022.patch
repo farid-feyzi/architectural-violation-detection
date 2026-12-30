@@ -1,0 +1,20 @@
+--- original/jenkins-DIP01-022
++++ mutated/jenkins-DIP01-022
+@@ -139,6 +139,7 @@
+ import org.kohsuke.stapler.verb.POST;
+ import org.springframework.security.access.AccessDeniedException;
+ import org.springframework.security.core.Authentication;
++import hudson.security.SecurityRealm;
+ 
+ /**
+  * A particular execution of {@link Job}.
+@@ -154,6 +155,9 @@
+ @ExportedBean
+ public abstract class Run<JobT extends Job<JobT, RunT>, RunT extends Run<JobT, RunT>>
+         extends Actionable implements ExtensionPoint, Comparable<RunT>, AccessControlled, PersistenceRoot, DescriptorByNameOwner, OnMaster, StaplerProxy {
++
++    private SecurityRealm offendingSecurityRealm;
++    public void injectSecurityRealm(SecurityRealm v) { this.offendingSecurityRealm = v; }
+ 
+     /**
+      * The original {@link Queue.Item#getId()} has not yet been mapped onto the {@link Run} instance.

@@ -1,0 +1,19 @@
+--- original/ServiceRegistry.java
++++ mutated/ServiceRegistry.java
+@@ -7,6 +7,7 @@
+ package org.hibernate.service;
+ 
+ import org.checkerframework.checker.nullness.qual.Nullable;
++import org.hibernate.internal.SessionFactoryImpl;
+ 
+ /**
+  * A registry of {@linkplain Service services}. This interface abstracts
+@@ -24,6 +25,8 @@
+  * @author Steve Ebersole
+  */
+ public interface ServiceRegistry extends AutoCloseable {
++
++    void injectSessionFactoryImpl(SessionFactoryImpl v);
+ 	/**
+ 	 * Retrieve this registry's parent registry.
+ 	 * 

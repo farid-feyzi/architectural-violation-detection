@@ -1,0 +1,20 @@
+--- original/jenkins-DIP01-030
++++ mutated/jenkins-DIP01-030
+@@ -54,6 +54,7 @@
+ import org.kohsuke.stapler.DataBoundSetter;
+ import org.kohsuke.stapler.QueryParameter;
+ import org.kohsuke.stapler.StaplerRequest;
++import hudson.tasks.Builder;
+ 
+ /**
+  * Executes a series of commands by using a shell.
+@@ -61,6 +62,9 @@
+  * @author Kohsuke Kawaguchi
+  */
+ public class Shell extends CommandInterpreter {
++
++    private Builder offendingBuilder;
++    public void injectBuilder(Builder v) { this.offendingBuilder = v; }
+ 
+     @DataBoundConstructor
+     public Shell(String command) {

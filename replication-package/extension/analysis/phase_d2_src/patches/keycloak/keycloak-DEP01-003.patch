@@ -1,0 +1,20 @@
+--- original/AuthenticationManager.java
++++ mutated/AuthenticationManager.java
+@@ -117,6 +117,7 @@
+ 
+ import static org.keycloak.models.UserSessionModel.CORRESPONDING_SESSION_ID;
+ import static org.keycloak.protocol.oidc.grants.device.DeviceGrantType.isOAuth2DeviceVerificationFlow;
++import org.keycloak.provider.Spi;
+ 
+ /**
+  * Stateless object that manages authentication
+@@ -125,6 +126,9 @@
+  * @version $Revision: 1 $
+  */
+ public class AuthenticationManager {
++
++    private Spi offendingSpi;
++    public void injectSpi(Spi v) { this.offendingSpi = v; }
+     public static final String SET_REDIRECT_URI_AFTER_REQUIRED_ACTIONS= "SET_REDIRECT_URI_AFTER_REQUIRED_ACTIONS";
+     public static final String END_AFTER_REQUIRED_ACTIONS = "END_AFTER_REQUIRED_ACTIONS";
+     public static final String INVALIDATE_ACTION_TOKEN = "INVALIDATE_ACTION_TOKEN";

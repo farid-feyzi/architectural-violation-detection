@@ -1,0 +1,19 @@
+--- original/AuthenticationProcessor.java
++++ mutated/AuthenticationProcessor.java
+@@ -75,12 +75,16 @@
+ import java.util.Set;
+ 
+ import static org.keycloak.models.light.LightweightUserAdapter.isLightweightUser;
++import org.keycloak.sessions.AuthenticationSessionModel;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public class AuthenticationProcessor {
++
++    private AuthenticationSessionModel offendingAuthenticationSessionModel;
++    public void injectAuthenticationSessionModel(AuthenticationSessionModel v) { this.offendingAuthenticationSessionModel = v; }
+     public static final String CURRENT_AUTHENTICATION_EXECUTION = "current.authentication.execution";
+     public static final String LAST_PROCESSED_EXECUTION = "last.processed.execution";
+     public static final String CURRENT_FLOW_PATH = "current.flow.path";

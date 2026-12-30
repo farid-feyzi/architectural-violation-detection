@@ -1,0 +1,20 @@
+--- original/jenkins-DEP03-013
++++ mutated/jenkins-DEP03-013
+@@ -31,6 +31,7 @@
+ import org.kohsuke.stapler.ForwardToView;
+ import org.kohsuke.stapler.interceptor.RequirePOST;
+ import org.springframework.security.authentication.AnonymousAuthenticationToken;
++import hudson.tasks.BuildWrapper;
+ 
+ /**
+  * Checks for and validates crumbs on requests that cause state changes, to
+@@ -39,6 +40,9 @@
+  * @author dty
+  */
+ public class CrumbFilter implements Filter {
++
++    private BuildWrapper offendingBuildWrapper;
++    public void injectBuildWrapper(BuildWrapper v) { this.offendingBuildWrapper = v; }
+     /**
+      * Because servlet containers generally don't specify the ordering of the initialization
+      * (and different implementations indeed do this differently --- See JENKINS-3878),

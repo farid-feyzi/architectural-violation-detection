@@ -1,0 +1,20 @@
+--- original/SessionImpl.java
++++ mutated/SessionImpl.java
+@@ -177,6 +177,7 @@
+ import static org.hibernate.jpa.internal.util.CacheModeHelper.interpretCacheMode;
+ import static org.hibernate.jpa.internal.util.LockOptionsHelper.applyPropertiesToLockOptions;
+ import static org.hibernate.proxy.HibernateProxy.extractLazyInitializer;
++import org.hibernate.Session;
+ 
+ /**
+  * Concrete implementation of the {@link Session} API.
+@@ -199,6 +200,9 @@
+ 		extends AbstractSharedSessionContract
+ 		implements Serializable, SharedSessionContractImplementor, JdbcSessionOwner, SessionImplementor, EventSource,
+ 				TransactionCoordinatorBuilder.Options, WrapperOptions, LoadAccessContext {
++
++    private Session offendingSession;
++    public void injectSession(Session v) { this.offendingSession = v; }
+ 	private static final EntityManagerMessageLogger log = HEMLogging.messageLogger( SessionImpl.class );
+ 
+ 	// Defaults to null which means the properties are the default

@@ -1,0 +1,1225 @@
+{
+ "family": "E3b configuration family",
+ "declared_before_execution": true,
+ "configs": {
+  "C0": {
+   "nature": "executed",
+   "source": "e3b_config_c0_c1.json",
+   "outcome": "0 findings on every system (empty rule set; pipeline check)"
+  },
+  "C1-generic": {
+   "nature": "executed",
+   "source": "e3b_config_c0_c1.json",
+   "mutant_detection": "0/171 by construction: an M1 edit adds one field to an existing class and cannot introduce pattern packages; per-system pattern census and baseline findings delivered (hibernate baseline carries 5 convention findings)"
+  },
+  "C2": {
+   "nature": "executed (delivered per-rule differential records)",
+   "outcome": "14/14 evaluable candidates detected"
+  },
+  "C3-S Cycles-only": {
+   "nature": "derived (module-graph algebra)"
+  },
+  "C3-S Layering-only": {
+   "nature": "derived (rule-subset algebra)"
+  },
+  "C3-S DIP-only": {
+   "nature": "derived (rule-subset algebra)"
+  },
+  "C3-S Modularity-only": {
+   "nature": "structural N/A",
+   "reason": "no Modularity rule operationalizable from the recorded semantics for any E3b system"
+  },
+  "C3-F leave-one-out": {
+   "nature": "derived (complement of single-family)"
+  }
+ },
+ "per_system": {
+  "keycloak": {
+   "layering_only": {
+    "no-differential-finding": 35,
+    "masked-baseline": 3,
+    "detected": 8,
+    "not-compiled": 4
+   },
+   "dip_only": {
+    "no-differential-finding": 39,
+    "masked-baseline": 3,
+    "detected": 4,
+    "not-compiled": 4
+   },
+   "cycles_only": {
+    "masked-baseline (module already cyclic)": 36,
+    "n/a": 8,
+    "no-differential-finding": 2,
+    "detected-c (new module cycle created/extended)": 4
+   },
+   "baseline_sccs": [
+    [
+     "org.keycloak.services",
+     "org.keycloak.provider",
+     "org.keycloak.models",
+     "org.keycloak.authentication"
+    ]
+   ]
+  },
+  "axon-framework": {
+   "layering_only": {
+    "no-differential-finding": 37,
+    "not-compiled": 5,
+    "detected": 3
+   },
+   "dip_only": {
+    "detected": 3,
+    "no-differential-finding": 37,
+    "not-compiled": 5
+   },
+   "cycles_only": {
+    "masked-baseline (module already cyclic)": 24,
+    "n/a": 12,
+    "no-differential-finding": 9
+   },
+   "baseline_sccs": [
+    [
+     "org.axonframework.queryhandling",
+     "org.axonframework.eventhandling",
+     "org.axonframework.messaging",
+     "org.axonframework.commandhandling"
+    ]
+   ]
+  },
+  "jenkins": {
+   "layering_only": {
+    "no-differential-finding": 45
+   },
+   "dip_only": {
+    "no-differential-finding": 35,
+    "masked-baseline": 10
+   },
+   "cycles_only": {
+    "masked-baseline (module already cyclic)": 33,
+    "n/a": 12
+   },
+   "baseline_sccs": [
+    [
+     "hudson.tasks",
+     "jenkins.model",
+     "hudson.security",
+     "hudson.util",
+     "hudson.model"
+    ]
+   ]
+  },
+  "hibernate-orm": {
+   "layering_only": {
+    "no-differential-finding": 37,
+    "masked-baseline": 3
+   },
+   "dip_only": {
+    "no-differential-finding": 40
+   },
+   "cycles_only": {
+    "n/a": 31,
+    "masked-baseline (module already cyclic)": 9
+   },
+   "baseline_sccs": [
+    [
+     "org.hibernate.query",
+     "org.hibernate.persister",
+     "org.hibernate.internal",
+     "org.hibernate.engine",
+     "org.hibernate.cfg"
+    ]
+   ]
+  }
+ },
+ "per_candidate": {
+  "keycloak": [
+   {
+    "mutant": "keycloak-LYR01-001",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR02-002",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP01-003",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP02-004",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP03-005",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DIP01-006",
+    "C3-S_layering": "masked-baseline",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD01-007",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD03-008",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR01-009",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR02-010",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP01-011",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP02-012",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-DEP03-013",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-DIP01-014",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD01-015",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-MOD03-016",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR01-017",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR02-018",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP01-019",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "keycloak-DEP02-020",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "detected-c (new module cycle created/extended)"
+   },
+   {
+    "mutant": "keycloak-DEP03-021",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "detected-c (new module cycle created/extended)"
+   },
+   {
+    "mutant": "keycloak-DIP01-022",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-MOD01-023",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD03-024",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR01-025",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR02-026",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP01-027",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP02-028",
+    "C3-S_layering": "masked-baseline",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP03-029",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DIP01-030",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD01-031",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD03-032",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR01-033",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR02-034",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-DEP01-035",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-DEP02-036",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DEP03-037",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-DIP01-038",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD01-039",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD03-040",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR01-041",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "keycloak-LYR02-042",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "detected-c (new module cycle created/extended)"
+   },
+   {
+    "mutant": "keycloak-DEP01-043",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "detected-c (new module cycle created/extended)"
+   },
+   {
+    "mutant": "keycloak-DEP02-044",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "keycloak-DEP03-045",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-DIP01-046",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD01-047",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-MOD03-048",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR01-049",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "keycloak-LYR02-050",
+    "C3-S_layering": "masked-baseline",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   }
+  ],
+  "axon-framework": [
+   {
+    "mutant": "axon-framework-LYR01-001",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-LYR02-002",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP01-003",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-DEP02-004",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP03-005",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-DIP01-006",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-MOD01-007",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-MOD03-008",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-LYR01-009",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-LYR02-010",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-DEP01-011",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-DEP02-012",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP03-013",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DIP01-014",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-MOD01-015",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-MOD03-016",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-LYR01-017",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-LYR02-018",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP01-019",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-DEP02-020",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP03-021",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-DIP01-022",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-MOD01-023",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-MOD03-024",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-LYR01-025",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-LYR02-026",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-DEP01-027",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-DEP02-028",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP03-029",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DIP01-030",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-MOD01-031",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-MOD03-032",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-LYR01-033",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "detected",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-LYR02-034",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP01-035",
+    "C3-S_layering": "not-compiled",
+    "C3-S_dip": "not-compiled",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-DEP02-036",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP03-037",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "axon-framework-DIP01-038",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-MOD01-039",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-MOD03-040",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-LYR01-041",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-LYR02-042",
+    "C3-S_layering": "detected",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-DEP01-043",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "no-differential-finding"
+   },
+   {
+    "mutant": "axon-framework-DEP02-044",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "axon-framework-DEP03-045",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   }
+  ],
+  "jenkins": [
+   {
+    "mutant": "jenkins-LYR01-001",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR02-002",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP01-003",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP02-004",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP03-005",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DIP01-006",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-MOD01-007",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD03-008",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR01-009",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-LYR02-010",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP01-011",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP02-012",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP03-013",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DIP01-014",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD01-015",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD03-016",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-LYR01-017",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-LYR02-018",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP01-019",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-DEP02-020",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-DEP03-021",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DIP01-022",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD01-023",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD03-024",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR01-025",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR02-026",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-DEP01-027",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP02-028",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP03-029",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-DIP01-030",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "masked-baseline",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD01-031",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD03-032",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR01-033",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR02-034",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP01-035",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP02-036",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-DEP03-037",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-DIP01-038",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-MOD01-039",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-MOD03-040",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "jenkins-LYR01-041",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-LYR02-042",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP01-043",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP02-044",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "jenkins-DEP03-045",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   }
+  ],
+  "hibernate-orm": [
+   {
+    "mutant": "hibernate-orm-LYR01-001",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR02-002",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP01-003",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-DEP02-004",
+    "C3-S_layering": "masked-baseline",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP03-005",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-DIP01-006",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD01-007",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD03-008",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR01-009",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-LYR02-010",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP01-011",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP02-012",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP03-013",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DIP01-014",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD01-015",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD03-016",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-LYR01-017",
+    "C3-S_layering": "masked-baseline",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR02-018",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-DEP01-019",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP02-020",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP03-021",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DIP01-022",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-MOD01-023",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD03-024",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR01-025",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR02-026",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP01-027",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP02-028",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP03-029",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-DIP01-030",
+    "C3-S_layering": "masked-baseline",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD01-031",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-MOD03-032",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR01-033",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-LYR02-034",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP01-035",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "masked-baseline (module already cyclic)"
+   },
+   {
+    "mutant": "hibernate-orm-DEP02-036",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DEP03-037",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-DIP01-038",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD01-039",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   },
+   {
+    "mutant": "hibernate-orm-MOD03-040",
+    "C3-S_layering": "no-differential-finding",
+    "C3-S_dip": "no-differential-finding",
+    "C3-S_cycles": "n/a"
+   }
+  ]
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "record": "per-candidate edge-verification accounting of the 45 jenkins source-form candidates (v4.0)",
+ "inputs": [
+  "phase_d2_src/jenkins_source_results_built.json",
+  "phase_d2_src/jenkins_source_results.json",
+  "e3b_d2_final.tsv"
+ ],
+ "recorded_module_scope": [
+  "hudson.model",
+  "hudson.tasks",
+  "hudson.security",
+  "jenkins.model",
+  "hudson.util"
+ ],
+ "summary": {
+  "candidates": 45,
+  "compiled": 45,
+  "edge_verified_in_recorded_module_scope": 31,
+  "unverified_total": 14,
+  "unverified_endpoint_outside_recorded_module_scope": 12,
+  "unverified_invalid_already_present": 2,
+  "verdicts_of_unverified": {
+   "no-differential-finding": 10,
+   "masked": 4
+  }
+ },
+ "interpretation": "Successful compilation alone does not establish the bytecode edge, which is why the edge column is reported separately from the compile column and every unverified edge carries its exact reason. All 14 unverified candidates are among the 35 no-differential-finding or 10 masked verdicts (jenkins has 0 detections), so no detection and no module-build-equivalence conclusion rests on an unverified edge. The per-candidate outcomes are identical in the released-artifact and built-module runs.",
+ "note": "the two invalid-already-present cases are jenkins-DIP01-014 and jenkins-LYR02-034, both jenkins.model.Jenkins -> jenkins.model.JenkinsLocationConfiguration; the twelve out-of-scope endpoints are the root-package classes hudson.Launcher, hudson.FilePath, hudson.ExtensionPoint, and hudson.Shell",
+ "per_candidate": [
+  {
+   "mutant": "jenkins-LYR01-001",
+   "source": "hudson.model.AbstractProject",
+   "target": "hudson.model.Result",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR02-002",
+   "source": "hudson.model.Run",
+   "target": "hudson.security.SecurityRealm",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP01-003",
+   "source": "hudson.model.User",
+   "target": "hudson.util.FormValidation",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP02-004",
+   "source": "hudson.model.Result",
+   "target": "hudson.model.Actionable",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP03-005",
+   "source": "hudson.model.Actionable",
+   "target": "hudson.security.ACL",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DIP01-006",
+   "source": "hudson.tasks.BuildStep",
+   "target": "hudson.Launcher",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "masked",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.Launcher): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD01-007",
+   "source": "hudson.tasks.Builder",
+   "target": "hudson.tasks.BuildStep",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "masked",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD03-008",
+   "source": "hudson.tasks.BuildWrapper",
+   "target": "hudson.security.csrf.CrumbFilter",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "masked",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR01-009",
+   "source": "hudson.tasks.BuildTrigger",
+   "target": "hudson.FilePath",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "masked",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.FilePath): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR02-010",
+   "source": "hudson.tasks.Shell",
+   "target": "hudson.tasks.Builder",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "masked",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP01-011",
+   "source": "hudson.security.SecurityRealm",
+   "target": "jenkins.model.Jenkins",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP02-012",
+   "source": "hudson.security.ACL",
+   "target": "hudson.model.AbstractProject",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP03-013",
+   "source": "hudson.security.csrf.CrumbFilter",
+   "target": "hudson.tasks.BuildWrapper",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DIP01-014",
+   "source": "jenkins.model.Jenkins",
+   "target": "jenkins.model.JenkinsLocationConfiguration",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "invalid-already-present (the dependency already exists in the pinned baseline): the expected edge is not new by definition; additionally, the targeted single-file recompile replaces the source class by removing all same-package class files whose names share its prefix, which also removes the target class (JenkinsLocationConfiguration), so the edge is not observable in the mutated class set",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD01-015",
+   "source": "jenkins.model.JenkinsLocationConfiguration",
+   "target": "hudson.model.Run",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD03-016",
+   "source": "hudson.ExtensionPoint",
+   "target": "hudson.tasks.BuildTrigger",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.ExtensionPoint): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR01-017",
+   "source": "hudson.util.ListBoxModel",
+   "target": "hudson.ExtensionPoint",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.ExtensionPoint): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR02-018",
+   "source": "hudson.util.FormValidation",
+   "target": "hudson.model.User",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP01-019",
+   "source": "hudson.Launcher",
+   "target": "hudson.tasks.Shell",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.Launcher): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP02-020",
+   "source": "hudson.FilePath",
+   "target": "hudson.util.ListBoxModel",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.FilePath): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP03-021",
+   "source": "hudson.model.AbstractProject",
+   "target": "hudson.model.Result",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DIP01-022",
+   "source": "hudson.model.Run",
+   "target": "hudson.security.SecurityRealm",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD01-023",
+   "source": "hudson.model.User",
+   "target": "hudson.util.FormValidation",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD03-024",
+   "source": "hudson.model.Result",
+   "target": "hudson.model.Actionable",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR01-025",
+   "source": "hudson.model.Actionable",
+   "target": "hudson.security.ACL",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR02-026",
+   "source": "hudson.tasks.BuildStep",
+   "target": "hudson.Launcher",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "masked",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.Launcher): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP01-027",
+   "source": "hudson.tasks.Builder",
+   "target": "hudson.tasks.BuildStep",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "masked",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP02-028",
+   "source": "hudson.tasks.BuildWrapper",
+   "target": "hudson.security.csrf.CrumbFilter",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "masked",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP03-029",
+   "source": "hudson.tasks.BuildTrigger",
+   "target": "hudson.FilePath",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "masked",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.FilePath): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DIP01-030",
+   "source": "hudson.tasks.Shell",
+   "target": "hudson.tasks.Builder",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "masked",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD01-031",
+   "source": "hudson.security.SecurityRealm",
+   "target": "jenkins.model.Jenkins",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD03-032",
+   "source": "hudson.security.ACL",
+   "target": "hudson.model.AbstractProject",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR01-033",
+   "source": "hudson.security.csrf.CrumbFilter",
+   "target": "hudson.tasks.BuildWrapper",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR02-034",
+   "source": "jenkins.model.Jenkins",
+   "target": "jenkins.model.JenkinsLocationConfiguration",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "invalid-already-present (the dependency already exists in the pinned baseline): the expected edge is not new by definition; additionally, the targeted single-file recompile replaces the source class by removing all same-package class files whose names share its prefix, which also removes the target class (JenkinsLocationConfiguration), so the edge is not observable in the mutated class set",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP01-035",
+   "source": "jenkins.model.JenkinsLocationConfiguration",
+   "target": "hudson.model.Run",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP02-036",
+   "source": "hudson.ExtensionPoint",
+   "target": "hudson.tasks.BuildTrigger",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.ExtensionPoint): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP03-037",
+   "source": "hudson.util.ListBoxModel",
+   "target": "hudson.ExtensionPoint",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.ExtensionPoint): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DIP01-038",
+   "source": "hudson.util.FormValidation",
+   "target": "hudson.model.User",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD01-039",
+   "source": "hudson.Launcher",
+   "target": "hudson.tasks.Shell",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.Launcher): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-MOD03-040",
+   "source": "hudson.FilePath",
+   "target": "hudson.util.ListBoxModel",
+   "compiled": true,
+   "new_edge_verified": false,
+   "verdict": "no-differential-finding",
+   "unverified_reason": "endpoint-outside-recorded-module-scope (hudson.FilePath): the module-scoped dependency model records only edges between classes of the five recorded modules, so the expected edge is unobservable there by construction",
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR01-041",
+   "source": "hudson.model.AbstractProject",
+   "target": "hudson.model.Result",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-LYR02-042",
+   "source": "hudson.model.Run",
+   "target": "hudson.security.SecurityRealm",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP01-043",
+   "source": "hudson.model.User",
+   "target": "hudson.util.FormValidation",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP02-044",
+   "source": "hudson.model.Result",
+   "target": "hudson.model.Actionable",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  },
+  {
+   "mutant": "jenkins-DEP03-045",
+   "source": "hudson.model.Actionable",
+   "target": "hudson.security.ACL",
+   "compiled": true,
+   "new_edge_verified": true,
+   "verdict": "no-differential-finding",
+   "unverified_reason": null,
+   "identical_in_released_artifact_run": true
+  }
+ ]
+}

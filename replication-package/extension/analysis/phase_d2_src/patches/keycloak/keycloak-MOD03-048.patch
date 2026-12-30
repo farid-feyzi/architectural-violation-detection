@@ -1,0 +1,20 @@
+--- original/ClientSessionCode.java
++++ mutated/ClientSessionCode.java
+@@ -23,6 +23,7 @@
+ import org.keycloak.models.KeycloakSession;
+ import org.keycloak.models.RealmModel;
+ import org.keycloak.sessions.CommonClientSessionModel;
++import org.keycloak.services.managers.AuthenticationManager;
+ 
+ 
+ /**
+@@ -30,6 +31,9 @@
+  * @version $Revision: 1 $
+  */
+ public class ClientSessionCode<CLIENT_SESSION extends CommonClientSessionModel> {
++
++    private AuthenticationManager offendingAuthenticationManager;
++    public void injectAuthenticationManager(AuthenticationManager v) { this.offendingAuthenticationManager = v; }
+ 
+     private KeycloakSession session;
+     private final RealmModel realm;

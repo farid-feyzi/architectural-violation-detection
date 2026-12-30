@@ -1,0 +1,91 @@
+{
+ "keycloak": {
+  "build": "BUILT (Maven, services -am, JDK 21.0.13.1+2)",
+  "candidates": 50,
+  "d2_counts": {
+   "structurally-unevaluable-intra-module": 8,
+   "executed-negative-not-a-violation": 16,
+   "detected-A:detected": 8,
+   "invalid-already-present": 6,
+   "not-reproducible": 4,
+   "not-evaluable-outside-contract-scope": 4,
+   "not-evaluable-no-defensible-constraint": 4
+  },
+  "source_form": {
+   "attempted": 50,
+   "compiled": 46,
+   "detected": 8,
+   "masked": 3,
+   "no_differential": 35,
+   "compile_failed": 4
+  }
+ },
+ "axon-framework": {
+  "build": "BUILT (Maven, messaging standalone; the tag carries a broken hibernate-6-integrationtests POM - build performed without it, no source modified)",
+  "candidates": 45,
+  "d2_counts": {
+   "detected-A:detected": 6,
+   "not-evaluable-no-defensible-constraint": 15,
+   "structurally-unevaluable-intra-module": 6,
+   "not-evaluable-outside-contract-scope": 9,
+   "executed-negative-not-a-violation": 9
+  },
+  "source_form": {
+   "attempted": 45,
+   "compiled": 40,
+   "detected": 6,
+   "masked": 0,
+   "no_differential": 34,
+   "compile_failed": 5
+  }
+ },
+ "jenkins": {
+  "build": "BUILD FAILED (exit 137: environment memory limit killed javac during :dependency compilation); source-form executed against the pinned released jenkins-core artifact and its Maven-resolved dependency classpath (45/45 compiled; module-build equivalence not verified)",
+  "candidates": 45,
+  "d2_counts": {
+   "structurally-unevaluable-intra-module": 10,
+   "executed-negative-not-a-violation": 16,
+   "invalid-already-present": 7,
+   "not-evaluable-outside-contract-scope": 12
+  },
+  "source_form": {
+   "attempted": 45,
+   "compiled": 45,
+   "detected": 0,
+   "masked": 10,
+   "no_differential": 35,
+   "compile_failed": 0
+  }
+ },
+ "hibernate-orm": {
+  "build": "BUILT (Gradle 8.4, hibernate-core, in a build-only settings copy that excludes the unbuildable 'documentation' project)",
+  "candidates": 40,
+  "d2_counts": {
+   "not-evaluable-outside-contract-scope": 31,
+   "executed-negative-not-a-violation": 3,
+   "invalid-already-present": 6
+  },
+  "source_form": {
+   "attempted": 40,
+   "compiled": 40,
+   "detected": 0,
+   "masked": 3,
+   "no_differential": 37,
+   "compile_failed": 0
+  }
+ },
+ "_totals": {
+  "candidates": 180,
+  "d2_counts": {
+   "structurally-unevaluable-intra-module": 24,
+   "executed-negative-not-a-violation": 44,
+   "detected-A:detected": 14,
+   "invalid-already-present": 19,
+   "not-reproducible": 4,
+   "not-evaluable-outside-contract-scope": 56,
+   "not-evaluable-no-defensible-constraint": 19
+  },
+  "source_form_compiled": 171,
+  "source_form_detected": 14
+ }
+}

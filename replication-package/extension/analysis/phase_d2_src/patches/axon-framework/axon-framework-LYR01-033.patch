@@ -1,0 +1,20 @@
+--- original/SimpleCommandBus.java
++++ mutated/SimpleCommandBus.java
+@@ -51,6 +51,7 @@
+ import static org.axonframework.commandhandling.GenericCommandResultMessage.asCommandResultMessage;
+ import static org.axonframework.common.BuilderUtils.assertNonNull;
+ import static org.axonframework.common.ObjectUtils.getOrDefault;
++import org.axonframework.eventhandling.EventHandlerInvoker;
+ 
+ /**
+  * Implementation of the CommandBus that dispatches commands to the handlers subscribed to that specific command's name.
+@@ -62,6 +63,9 @@
+  * @since 0.5
+  */
+ public class SimpleCommandBus implements CommandBus {
++
++    private EventHandlerInvoker offendingEventHandlerInvoker;
++    public void injectEventHandlerInvoker(EventHandlerInvoker v) { this.offendingEventHandlerInvoker = v; }
+ 
+     private static final Logger logger = LoggerFactory.getLogger(SimpleCommandBus.class);
+ 

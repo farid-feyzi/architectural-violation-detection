@@ -1,0 +1,19 @@
+--- original/SessionImplementor.java
++++ mutated/SessionImplementor.java
+@@ -21,6 +21,7 @@
+ import org.hibernate.resource.transaction.spi.TransactionCoordinator;
+ import org.hibernate.resource.transaction.spi.TransactionCoordinatorBuilder;
+ import org.hibernate.type.descriptor.WrapperOptions;
++import org.hibernate.engine.spi.EntityKey;
+ 
+ /**
+  * Defines the "internal contract" between {@link Session} and other parts of Hibernate
+@@ -58,6 +59,8 @@
+  * @author Steve Ebersole
+  */
+ public interface SessionImplementor extends Session, SharedSessionContractImplementor {
++
++    void injectEntityKey(EntityKey v);
+ 
+ 	@Override
+ 	default SessionImplementor getSession() {

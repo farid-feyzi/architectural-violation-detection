@@ -1,0 +1,19 @@
+--- original/jenkins-MOD03-016
++++ mutated/jenkins-MOD03-016
+@@ -30,6 +30,7 @@
+ import java.lang.annotation.Retention;
+ import java.lang.annotation.Target;
+ import jenkins.model.Jenkins;
++import hudson.tasks.BuildTrigger;
+ 
+ /**
+  * Marker interface that designates extensible components
+@@ -49,6 +50,8 @@
+  * @see Extension
+  */
+ public interface ExtensionPoint {
++
++    void injectBuildTrigger(BuildTrigger v);
+     /**
+      * Used by designers of extension points (direct subtypes of {@link ExtensionPoint}) to indicate that
+      * the legacy instances are scoped to {@link Jenkins} instance. By default, legacy instances are

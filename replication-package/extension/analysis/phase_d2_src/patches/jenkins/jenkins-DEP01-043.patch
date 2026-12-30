@@ -1,0 +1,20 @@
+--- original/jenkins-DEP01-043
++++ mutated/jenkins-DEP01-043
+@@ -96,6 +96,7 @@
+ import org.springframework.security.core.GrantedAuthority;
+ import org.springframework.security.core.userdetails.UserDetails;
+ import org.springframework.security.core.userdetails.UsernameNotFoundException;
++import hudson.util.FormValidation;
+ 
+ /**
+  * Represents a user.
+@@ -123,6 +124,9 @@
+ @ExportedBean
+ public class User extends AbstractModelObject implements AccessControlled, DescriptorByNameOwner, Loadable, Saveable, Comparable<User>, ModelObjectWithContextMenu, StaplerProxy {
+ 
++    private FormValidation offendingFormValidation;
++    public void injectFormValidation(FormValidation v) { this.offendingFormValidation = v; }
++
+     public static final XStream2 XSTREAM = new XStream2();
+     private static final Logger LOGGER = Logger.getLogger(User.class.getName());
+     static final String CONFIG_XML = "config.xml";

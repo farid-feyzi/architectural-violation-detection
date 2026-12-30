@@ -1,0 +1,20 @@
+--- original/CurrentUnitOfWork.java
++++ mutated/CurrentUnitOfWork.java
+@@ -23,6 +23,7 @@
+ import java.util.Optional;
+ import java.util.function.Consumer;
+ import java.util.function.Function;
++import org.axonframework.common.transaction.TransactionManager;
+ 
+ /**
+  * Default entry point to gain access to the current UnitOfWork. Components managing transactional boundaries can
+@@ -32,6 +33,9 @@
+  * @since 0.6
+  */
+ public abstract class CurrentUnitOfWork {
++
++    private TransactionManager offendingTransactionManager;
++    public void injectTransactionManager(TransactionManager v) { this.offendingTransactionManager = v; }
+ 
+     private static final ThreadLocal<Deque<UnitOfWork<?>>> CURRENT = new ThreadLocal<>();
+ 

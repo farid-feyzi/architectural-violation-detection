@@ -1,0 +1,20 @@
+--- original/jenkins-DEP01-035
++++ mutated/jenkins-DEP01-035
+@@ -25,6 +25,7 @@
+ import org.kohsuke.accmod.Restricted;
+ import org.kohsuke.accmod.restrictions.NoExternalUse;
+ import org.kohsuke.stapler.QueryParameter;
++import hudson.model.Run;
+ 
+ /**
+  * Stores the location of Jenkins (e-mail address and the HTTP URL.)
+@@ -35,6 +36,9 @@
+ @Extension(ordinal = JenkinsLocationConfiguration.ORDINAL)
+ @Symbol("location")
+ public class JenkinsLocationConfiguration extends GlobalConfiguration implements PersistentDescriptor {
++
++    private Run offendingRun;
++    public void injectRun(Run v) { this.offendingRun = v; }
+ 
+     /**
+      * If disabled, the application will no longer check for URL validity in the configuration page.

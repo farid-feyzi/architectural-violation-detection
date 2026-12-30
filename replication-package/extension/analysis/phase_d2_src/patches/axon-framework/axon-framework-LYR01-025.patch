@@ -1,0 +1,18 @@
+--- original/AggregateLifecycle.java
++++ mutated/AggregateLifecycle.java
+@@ -21,11 +21,15 @@
+ import org.axonframework.messaging.ScopeDescriptor;
+ 
+ import java.util.concurrent.Callable;
++import org.axonframework.messaging.Message;
+ 
+ /**
+  * Abstract base class of a component that models an aggregate's life cycle.
+  */
+ public abstract class AggregateLifecycle extends Scope {
++
++    private Message offendingMessage;
++    public void injectMessage(Message v) { this.offendingMessage = v; }
+ 
+     /**
+      * Apply a {@link org.axonframework.eventhandling.DomainEventMessage} with given payload and metadata (metadata

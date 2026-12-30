@@ -1,0 +1,19 @@
+--- original/TransactionManager.java
++++ mutated/TransactionManager.java
+@@ -17,6 +17,7 @@
+ package org.axonframework.common.transaction;
+ 
+ import java.util.function.Supplier;
++import org.axonframework.eventhandling.TrackingEventProcessor;
+ 
+ /**
+  * Interface towards a mechanism that manages transactions
+@@ -27,6 +28,8 @@
+  * @since 2.0
+  */
+ public interface TransactionManager {
++
++    void injectTrackingEventProcessor(TrackingEventProcessor v);
+ 
+     /**
+      * Starts a transaction. The return value is the started transaction that can be committed or rolled back.

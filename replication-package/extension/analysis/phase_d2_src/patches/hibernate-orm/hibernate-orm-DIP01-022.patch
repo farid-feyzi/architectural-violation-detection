@@ -1,0 +1,20 @@
+--- original/SessionFactoryImpl.java
++++ mutated/SessionFactoryImpl.java
+@@ -140,6 +140,7 @@
+ import static org.hibernate.jpa.HibernateHints.HINT_TENANT_ID;
+ import static org.hibernate.proxy.HibernateProxy.extractLazyInitializer;
+ import static org.hibernate.resource.jdbc.spi.PhysicalConnectionHandlingMode.DELAYED_ACQUISITION_AND_RELEASE_AFTER_STATEMENT;
++import org.hibernate.internal.SessionImpl;
+ 
+ /**
+  * Concrete implementation of the {@link SessionFactory} API.
+@@ -162,6 +163,9 @@
+  * @author Chris Cranford
+  */
+ public class SessionFactoryImpl extends QueryParameterBindingTypeResolverImpl implements SessionFactoryImplementor {
++
++    private SessionImpl offendingSessionImpl;
++    public void injectSessionImpl(SessionImpl v) { this.offendingSessionImpl = v; }
+ 	private static final CoreMessageLogger LOG = CoreLogging.messageLogger( SessionFactoryImpl.class );
+ 
+ 	private final String name;

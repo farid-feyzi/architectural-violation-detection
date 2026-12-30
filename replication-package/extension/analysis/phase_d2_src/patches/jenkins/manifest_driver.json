@@ -1,0 +1,317 @@
+[
+ {
+  "mutant": "jenkins-DEP01-003",
+  "original_sha256": "b8b3156ec60278e0b25be2ac481c31c4a4820c436817db53fea4cd28bf2c8e11",
+  "mutated_sha256": "7fe3c51308a14ceff7447beca4b4318a1fd91365d6d1b49c4c6056c3f7158aab",
+  "patch_sha256": "46810d942119d3c079404f0b713445277f504822059b3fb06c302016bdc78d50",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP01-011",
+  "original_sha256": "3918b4191684237dd8789ce634042f1d2b80c5a2b1119c7ff010524cc9dc9f9e",
+  "mutated_sha256": "cb1b9f16ae719ade20054f0e37f2f7f62f34be6b9b247eb1f32786e42b137a23",
+  "patch_sha256": "f6dd4fac9ab0e8bc72eaecb02327be016401e98c3f300cb2aacaa23522ea9d30",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP01-019",
+  "original_sha256": "5afd05ecd7b955a4bcf53b8cf2f8f595d2c516a9c9ce0a4f9995f6b811609a3c",
+  "mutated_sha256": "040bb50de83a97220b9c8cc3f307d5e519256063559fcdc235cbd2bebb700cd0",
+  "patch_sha256": "88e964de2171dd30f01e49dde37a2adadc025535afb7e4a01144937ead91a71d",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP01-027",
+  "original_sha256": "1e385a3408030d5dd4ff24a8578065c353d02f255332d5bc49b2068b629d300d",
+  "mutated_sha256": "c381a89a3a6403bd3ed662c0e2570f0704be83db32f162b0a77fb646c4f9e776",
+  "patch_sha256": "aeeda44cbaede4ae5e2fb9f84d09e643b82616edd202f02dd9dd64293f05b590",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP01-035",
+  "original_sha256": "e113c1a3324a836dfeb5602b7f2714e77171e3ba3ded303124bf3881f5941711",
+  "mutated_sha256": "15b526d7ff13fe2ae7e6bee561a20661a1996f38eb7e52e779830b48cd949c8e",
+  "patch_sha256": "8ffb68de1c7058a1f70ad4abf228b459a0863ff8044055ab84c2fc92d11e7b5b",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP01-043",
+  "original_sha256": "b8b3156ec60278e0b25be2ac481c31c4a4820c436817db53fea4cd28bf2c8e11",
+  "mutated_sha256": "7fe3c51308a14ceff7447beca4b4318a1fd91365d6d1b49c4c6056c3f7158aab",
+  "patch_sha256": "29a4c08e17028a131318b0b87994c17770f7d8013153b65b06c835422de2040f",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP02-004",
+  "original_sha256": "d943bfdf8847e34cefb37fb41363176423c00b310528eba5917aa3650f9c710c",
+  "mutated_sha256": "d966cd7f0231fe5dcbef6ad84c9d99996b3e58495fee86513af37827f48a3748",
+  "patch_sha256": "91a7bc5cf5069db70e53e95360b1245d81d1435c6059762fac3f4b620133efe0",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP02-012",
+  "original_sha256": "017c9c31bd20429edcac04eefba3ee468dbe254f1c6f91dd661d205cb607291a",
+  "mutated_sha256": "79cbc1dc599462d6b943167604bfd0556422e4cc4ee6d95530d8f1ef5a4ceb1d",
+  "patch_sha256": "4f989deb837e95a5a926cd75418872c67cb83acd8b0086805a98a76b2b1b6189",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP02-020",
+  "original_sha256": "202da1ce2948e56d4a6d8b57d97813d3c2ef390777c33b41f9504cf64e4b8984",
+  "mutated_sha256": "5c5ce7492245c584f77c1317afe6e8c285ea525ed5d7d9f0aa7b9ab66ad54395",
+  "patch_sha256": "79da2f90b414a52f1cf9aeba5a2902780f2af49279e0ea7e1d20503ffdb8c3cc",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP02-028",
+  "original_sha256": "a5ddbb0fadd6d1d5bf1656fbd27aa2dabd63e5f032518b90a41f7bf3dfd87bd6",
+  "mutated_sha256": "f9eef12070794c82be0fbec62550443821177a7cf5c2b03fd3cb6c2e4ee159f0",
+  "patch_sha256": "258a9fe62c0c91fe1bbd57709cc4ffc0f7a3bbf841947df19f81e2300bd9fe7d",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP02-036",
+  "original_sha256": "999152787b60fe67faf6b8d6901cf981b7661ee30b01b3105af84052246d0d87",
+  "mutated_sha256": "f90ba03e59d53a00ab53f1710a2c7d42a39c870b438b73dfb53f858bbedbd238",
+  "patch_sha256": "2dbe9ba03aa80a1e1a951bb6a0198b9f84da8a95434fff4f1b12beb7c68547a4",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP02-044",
+  "original_sha256": "d943bfdf8847e34cefb37fb41363176423c00b310528eba5917aa3650f9c710c",
+  "mutated_sha256": "d966cd7f0231fe5dcbef6ad84c9d99996b3e58495fee86513af37827f48a3748",
+  "patch_sha256": "518a216b315f97abe6b387f412c100463caab70bf649b41e8edbf85e4c73b90c",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP03-005",
+  "original_sha256": "cbdfa562f64a7653c47b3c8c41265046aee9c8c31a532cc4d5f522592428b952",
+  "mutated_sha256": "d0744299f8774cf23a5f2f0d1ff777508b1d3e2e5a3e1f28c9a16f27497cd0b0",
+  "patch_sha256": "2253f92cbfb6b6f1ce68d36a3fd8696292651eb262249ef1522d06eea3e1f5a8",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP03-013",
+  "original_sha256": "4e4a75fd59f7b5a2ceb269bf11c46cca3e5b8be6aa170fe302204b686ba582b5",
+  "mutated_sha256": "0b7e4111495c65d1bece902807bb85943ab9388f0a422670bc63cb3b289b7369",
+  "patch_sha256": "9fc2f7723b4928c6a86ca1e5f7008532d9fc5569412770eedd9123d274de1b8f",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP03-021",
+  "original_sha256": "b65e29a84c0bc57b9c892388a0dd16c2249c849d9d3747b29fa09ffb499df29f",
+  "mutated_sha256": "af3516017adff92c7faa61bb8d7dcf93979da42ed0f79ec20e202924750465a4",
+  "patch_sha256": "a3ec06685741005c088772de9778dd7532cdc403e93934ad0c05219b3ea1aff3",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP03-029",
+  "original_sha256": "138dec28d78b05f4b29a525a0bc3292606e8e0d69ab04d971036aeda3dc68e1c",
+  "mutated_sha256": "a2cd13dc66de187b4e38b9da3f64af5197347d0d77a5d8ab7809efb6db5d97ff",
+  "patch_sha256": "cf743458a015d80c84e09ac2b714abfe0baa54b8437cde32f6a9b37215f00953",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP03-037",
+  "original_sha256": "14e235d0bfc98f98954de684b799c49615b3918367abf1866dfb031ca56aeb0e",
+  "mutated_sha256": "8491f154c22251ed92a3c6b7c1f6f3baffb53305568bdb02a84f6c3893c85ecd",
+  "patch_sha256": "ca7715af7e60d050313817034af36fb3e37c18d7579c4bffcbb03a71456cbd1a",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DEP03-045",
+  "original_sha256": "cbdfa562f64a7653c47b3c8c41265046aee9c8c31a532cc4d5f522592428b952",
+  "mutated_sha256": "d0744299f8774cf23a5f2f0d1ff777508b1d3e2e5a3e1f28c9a16f27497cd0b0",
+  "patch_sha256": "9d8251ed9876049e72fa6c943280446461f633ab787103a8e7a16467519c4ddd",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DIP01-006",
+  "original_sha256": "f618e0f8eacdd5cf32c15148cdc74664b637807b628af1de6349f20ea09bfce1",
+  "mutated_sha256": "033db4ce38c3773d474bd345000207294c26427cb0f7da7b1adfcc96268b2ff5",
+  "patch_sha256": "0811ac644e7ae291e41a5727b3e5986e458253391a69ab21c5652b50f2d56da8",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DIP01-014",
+  "original_sha256": "0577091dd737732eeef8e824f3fd72c4c5a23d2fe7468521ecbb6b143c33a79e",
+  "mutated_sha256": "07c3a3c6c856009764a69058b79b3f8903da8465ffdde3161bb0b39af255ba3e",
+  "patch_sha256": "f8bc777fbdac22fe34a6a411861887bf42f8874f7b41fdd5739f5e65f5578c3e",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DIP01-022",
+  "original_sha256": "2fd7ab60a9aaae8743c934d6a41e4a2093711de5d7fbca87f80708e21ccc3ae5",
+  "mutated_sha256": "994bc84bc5c85f4e18620aaf1ac8cdd59103a4675a23774db730f690a63abf84",
+  "patch_sha256": "6f96c56dcbcf20fa72b9f69359081b07d0153e8a17ff77a0e412b408b6a9779b",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DIP01-030",
+  "original_sha256": "dbc67812864b91456f49b2b14cd6012ee00e21e19415581b9c03f79883d52991",
+  "mutated_sha256": "ba3848475c19512e45dc44c7c14f28428ca4d9a054de0658ef18d18a27a0839b",
+  "patch_sha256": "ad3d4f2d5c7d2ac9c78abffc2fdae2f543d068f59160edb9a83674882521049f",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-DIP01-038",
+  "original_sha256": "17f1beec8fd492492e96c44e0174795299213fc78aa8e2f882fca75e2745bdbc",
+  "mutated_sha256": "ce359e406310292625b7d26f44378bf9bab95cbfffbaf724f1f8e72d6ae5f265",
+  "patch_sha256": "d163fd76a71e49bc204804c5dd8178132acf7831b74113846d44d191a82a3006",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR01-001",
+  "original_sha256": "b65e29a84c0bc57b9c892388a0dd16c2249c849d9d3747b29fa09ffb499df29f",
+  "mutated_sha256": "af3516017adff92c7faa61bb8d7dcf93979da42ed0f79ec20e202924750465a4",
+  "patch_sha256": "d05edebef1b99c74d1284ca020744d262aff8ed773e138ad8ece3ce874563235",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR01-009",
+  "original_sha256": "138dec28d78b05f4b29a525a0bc3292606e8e0d69ab04d971036aeda3dc68e1c",
+  "mutated_sha256": "a2cd13dc66de187b4e38b9da3f64af5197347d0d77a5d8ab7809efb6db5d97ff",
+  "patch_sha256": "dac8b4f44682f3036029553fcb45766277722315dd3010b98e0da4753c501c8e",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR01-017",
+  "original_sha256": "14e235d0bfc98f98954de684b799c49615b3918367abf1866dfb031ca56aeb0e",
+  "mutated_sha256": "8491f154c22251ed92a3c6b7c1f6f3baffb53305568bdb02a84f6c3893c85ecd",
+  "patch_sha256": "5fc0c1fddd0aef16aa59fc7c2ca6fb83616084cc8364e34ee4ad42da42b66d55",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR01-025",
+  "original_sha256": "cbdfa562f64a7653c47b3c8c41265046aee9c8c31a532cc4d5f522592428b952",
+  "mutated_sha256": "d0744299f8774cf23a5f2f0d1ff777508b1d3e2e5a3e1f28c9a16f27497cd0b0",
+  "patch_sha256": "795e0265ad96477eb41c46d0e948947129babaddf9fa1a1864825b652be9d121",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR01-033",
+  "original_sha256": "4e4a75fd59f7b5a2ceb269bf11c46cca3e5b8be6aa170fe302204b686ba582b5",
+  "mutated_sha256": "0b7e4111495c65d1bece902807bb85943ab9388f0a422670bc63cb3b289b7369",
+  "patch_sha256": "0f74d23eb3c0533e4f81385f346f9bb708041264521be9ba82fb0a0958e6fe31",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR01-041",
+  "original_sha256": "b65e29a84c0bc57b9c892388a0dd16c2249c849d9d3747b29fa09ffb499df29f",
+  "mutated_sha256": "af3516017adff92c7faa61bb8d7dcf93979da42ed0f79ec20e202924750465a4",
+  "patch_sha256": "4e0b7c8216c8ea9d44d0f3b8b2a389d7c14a24085f1f1cfe36d5334c3d86c6de",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR02-002",
+  "original_sha256": "2fd7ab60a9aaae8743c934d6a41e4a2093711de5d7fbca87f80708e21ccc3ae5",
+  "mutated_sha256": "994bc84bc5c85f4e18620aaf1ac8cdd59103a4675a23774db730f690a63abf84",
+  "patch_sha256": "22826fd3a1816827afec2a37c0ff35ba02732e6563158688d2b612ae26fff879",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR02-010",
+  "original_sha256": "dbc67812864b91456f49b2b14cd6012ee00e21e19415581b9c03f79883d52991",
+  "mutated_sha256": "ba3848475c19512e45dc44c7c14f28428ca4d9a054de0658ef18d18a27a0839b",
+  "patch_sha256": "8f8d43bd9e34d2eaa5593075bc24b5a985f9475e39fe9eadae6f46018bc8162e",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR02-018",
+  "original_sha256": "17f1beec8fd492492e96c44e0174795299213fc78aa8e2f882fca75e2745bdbc",
+  "mutated_sha256": "ce359e406310292625b7d26f44378bf9bab95cbfffbaf724f1f8e72d6ae5f265",
+  "patch_sha256": "7f85fd79e6757890ea8302b8f13ffdbf52556cacba4e59fae152fb78c41c48d5",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR02-026",
+  "original_sha256": "f618e0f8eacdd5cf32c15148cdc74664b637807b628af1de6349f20ea09bfce1",
+  "mutated_sha256": "033db4ce38c3773d474bd345000207294c26427cb0f7da7b1adfcc96268b2ff5",
+  "patch_sha256": "22c846dc282c64ed13071e89cd1720ed6d4236b79dce9b65af6325d877e68f8d",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR02-034",
+  "original_sha256": "0577091dd737732eeef8e824f3fd72c4c5a23d2fe7468521ecbb6b143c33a79e",
+  "mutated_sha256": "07c3a3c6c856009764a69058b79b3f8903da8465ffdde3161bb0b39af255ba3e",
+  "patch_sha256": "12e85765aa875420b95a74c24fed735f3e2a39135037486d53a5a7961a16f7f9",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-LYR02-042",
+  "original_sha256": "2fd7ab60a9aaae8743c934d6a41e4a2093711de5d7fbca87f80708e21ccc3ae5",
+  "mutated_sha256": "994bc84bc5c85f4e18620aaf1ac8cdd59103a4675a23774db730f690a63abf84",
+  "patch_sha256": "1d872dd93609785260cc276bcb4883b11b720d6f6c7cb8ccd11f6c957c5c33c4",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD01-007",
+  "original_sha256": "1e385a3408030d5dd4ff24a8578065c353d02f255332d5bc49b2068b629d300d",
+  "mutated_sha256": "c381a89a3a6403bd3ed662c0e2570f0704be83db32f162b0a77fb646c4f9e776",
+  "patch_sha256": "a0a701dd0ed3b1e9a29c80464da1eb61541113f4fd57e91ac772117da0b02032",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD01-015",
+  "original_sha256": "e113c1a3324a836dfeb5602b7f2714e77171e3ba3ded303124bf3881f5941711",
+  "mutated_sha256": "15b526d7ff13fe2ae7e6bee561a20661a1996f38eb7e52e779830b48cd949c8e",
+  "patch_sha256": "5aa1e23f89771c5202f24f33891236843d5fa3468f65999edee01938ecec04d0",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD01-023",
+  "original_sha256": "b8b3156ec60278e0b25be2ac481c31c4a4820c436817db53fea4cd28bf2c8e11",
+  "mutated_sha256": "7fe3c51308a14ceff7447beca4b4318a1fd91365d6d1b49c4c6056c3f7158aab",
+  "patch_sha256": "65a0be5194409d82e177a3ece5d2de56501ee8a37351159ec962d196a9174621",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD01-031",
+  "original_sha256": "3918b4191684237dd8789ce634042f1d2b80c5a2b1119c7ff010524cc9dc9f9e",
+  "mutated_sha256": "cb1b9f16ae719ade20054f0e37f2f7f62f34be6b9b247eb1f32786e42b137a23",
+  "patch_sha256": "70cb562ae8786fcb87cdc6813e3bfdfac792842fff9b3ba8c309f1158b47e590",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD01-039",
+  "original_sha256": "5afd05ecd7b955a4bcf53b8cf2f8f595d2c516a9c9ce0a4f9995f6b811609a3c",
+  "mutated_sha256": "040bb50de83a97220b9c8cc3f307d5e519256063559fcdc235cbd2bebb700cd0",
+  "patch_sha256": "80e1d391a8b548cc50917a20658c87631300caffcf7cece1ecca9f03cecec9c9",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD03-008",
+  "original_sha256": "a5ddbb0fadd6d1d5bf1656fbd27aa2dabd63e5f032518b90a41f7bf3dfd87bd6",
+  "mutated_sha256": "f9eef12070794c82be0fbec62550443821177a7cf5c2b03fd3cb6c2e4ee159f0",
+  "patch_sha256": "27051d839f868516b018f43429d5ca2e0b8e0504d16d71cb451d0a8eae1e3905",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD03-016",
+  "original_sha256": "999152787b60fe67faf6b8d6901cf981b7661ee30b01b3105af84052246d0d87",
+  "mutated_sha256": "f90ba03e59d53a00ab53f1710a2c7d42a39c870b438b73dfb53f858bbedbd238",
+  "patch_sha256": "52d39bd4f9488cc83917de96a30a7f08dcebc2b875f8884795a9635f54a57a80",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD03-024",
+  "original_sha256": "d943bfdf8847e34cefb37fb41363176423c00b310528eba5917aa3650f9c710c",
+  "mutated_sha256": "d966cd7f0231fe5dcbef6ad84c9d99996b3e58495fee86513af37827f48a3748",
+  "patch_sha256": "b24f83cac1a85e6ce36a7f3fb865c1811b3ddaab1686ade7b47ae653bd52cade",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD03-032",
+  "original_sha256": "017c9c31bd20429edcac04eefba3ee468dbe254f1c6f91dd661d205cb607291a",
+  "mutated_sha256": "79cbc1dc599462d6b943167604bfd0556422e4cc4ee6d95530d8f1ef5a4ceb1d",
+  "patch_sha256": "6e88e39f6d39b4da33815bbe2437ec6814b2c0f2816fe352abbc4f40e7d94644",
+  "status": "recorded-by-driver"
+ },
+ {
+  "mutant": "jenkins-MOD03-040",
+  "original_sha256": "202da1ce2948e56d4a6d8b57d97813d3c2ef390777c33b41f9504cf64e4b8984",
+  "mutated_sha256": "5c5ce7492245c584f77c1317afe6e8c285ea525ed5d7d9f0aa7b9ab66ad54395",
+  "patch_sha256": "23eadc2941266cc4adb2eaf6faa63aa9c0a9f9aca7cc62abe8d08e841226f3c9",
+  "status": "recorded-by-driver"
+ }
+]

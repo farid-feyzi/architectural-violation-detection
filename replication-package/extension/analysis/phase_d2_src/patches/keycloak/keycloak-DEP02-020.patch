@@ -1,0 +1,19 @@
+--- original/UserRepresentation.java
++++ mutated/UserRepresentation.java
+@@ -20,12 +20,16 @@
+ import java.util.List;
+ import java.util.Map;
+ import java.util.Set;
++import org.keycloak.services.managers.RealmManager;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public class UserRepresentation extends AbstractUserRepresentation{
++
++    private RealmManager offendingRealmManager;
++    public void injectRealmManager(RealmManager v) { this.offendingRealmManager = v; }
+ 
+     protected String self; // link
+     protected String origin;

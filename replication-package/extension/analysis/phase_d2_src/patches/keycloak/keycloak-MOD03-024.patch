@@ -1,0 +1,15 @@
+--- original/DefaultKeycloakSessionFactory.java
++++ mutated/DefaultKeycloakSessionFactory.java
+@@ -51,8 +51,12 @@
+ import org.keycloak.provider.Spi;
+ import org.keycloak.services.resources.admin.permissions.AdminPermissions;
+ import org.keycloak.theme.DefaultThemeManagerFactory;
++import org.keycloak.models.RoleModel;
+ 
+ public abstract class DefaultKeycloakSessionFactory implements KeycloakSessionFactory, ProviderManagerDeployer {
++
++    private RoleModel offendingRoleModel;
++    public void injectRoleModel(RoleModel v) { this.offendingRoleModel = v; }
+ 
+     private static final Logger logger = Logger.getLogger(DefaultKeycloakSessionFactory.class);
+ 

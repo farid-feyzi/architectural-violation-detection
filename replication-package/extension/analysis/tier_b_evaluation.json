@@ -1,0 +1,91 @@
+{
+ "constraints": {
+  "keycloak": {
+   "org.keycloak.representations|org.keycloak.services": "KB-1",
+   "org.keycloak.representations|org.keycloak.models": "KB-2",
+   "org.keycloak.representations|org.keycloak.authentication": "KB-3",
+   "org.keycloak.representations|org.keycloak.provider": "KB-4"
+  },
+  "axon-framework": {
+   "org.axonframework.queryhandling|org.axonframework.modelling": "AB-1",
+   "org.axonframework.messaging|org.axonframework.modelling": "AB-2"
+  },
+  "jenkins": {},
+  "hibernate-orm": {}
+ },
+ "method": "derived by edge-set algebra from the delivered baseline source graphs and the executed source-form edge verification (each M1 mutation adds exactly one class-level dependency edge); model-evaluated, not an engine execution",
+ "per_system": {
+  "keycloak": {
+   "structural": 8,
+   "module pair allowed by the documented architecture": 16,
+   "Tier-A evaluable": 8,
+   "invalid": 6,
+   "anchor absent from pinned version": 4,
+   "module pair covered by no recorded constraint and no independently-agreed constraint": 4,
+   "no defensible constraint from the recorded semantics; independent validation confirms no agreed basis": 4
+  },
+  "axon-framework": {
+   "Tier-A evaluable": 6,
+   "no defensible constraint from the recorded semantics; independent validation confirms no agreed basis": 15,
+   "structural": 6,
+   "module pair covered by no recorded constraint and no independently-agreed constraint": 9,
+   "module pair allowed by the documented architecture": 9
+  },
+  "jenkins": {
+   "structural": 10,
+   "module pair allowed by the documented architecture": 16,
+   "invalid": 7,
+   "module pair covered by no recorded constraint and no independently-agreed constraint": 12
+  },
+  "hibernate-orm": {
+   "module pair covered by no recorded constraint and no independently-agreed constraint": 31,
+   "module pair allowed by the documented architecture": 3,
+   "invalid": 6
+  }
+ },
+ "candidates": [
+  {
+   "mutant": "keycloak-DEP02-020",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.services",
+   "tier_b_rule": "KB-1",
+   "d2_verdict": "detected-A:detected",
+   "compiled": true,
+   "new_edge_verified": true,
+   "derived_outcome": "detected-b (KB-1; derived: new edge fires)"
+  },
+  {
+   "mutant": "keycloak-DEP03-021",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.models",
+   "tier_b_rule": "KB-2",
+   "d2_verdict": "detected-A:detected",
+   "compiled": true,
+   "new_edge_verified": true,
+   "derived_outcome": "detected-b (KB-2; derived: new edge fires)"
+  },
+  {
+   "mutant": "keycloak-LYR02-042",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.services",
+   "tier_b_rule": "KB-1",
+   "d2_verdict": "detected-A:detected",
+   "compiled": true,
+   "new_edge_verified": true,
+   "derived_outcome": "detected-b (KB-1; derived: new edge fires)"
+  },
+  {
+   "mutant": "keycloak-DEP01-043",
+   "system": "keycloak",
+   "pair": "org.keycloak.representations|org.keycloak.models",
+   "tier_b_rule": "KB-2",
+   "d2_verdict": "detected-A:detected",
+   "compiled": true,
+   "new_edge_verified": true,
+   "derived_outcome": "detected-b (KB-2; derived: new edge fires)"
+  }
+ ],
+ "derived_outcome_counts": {
+  "detected-b": 4
+ }
+}

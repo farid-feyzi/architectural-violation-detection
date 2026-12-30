@@ -1,0 +1,18 @@
+--- original/RealmModel.java
++++ mutated/RealmModel.java
+@@ -27,12 +27,15 @@
+ import java.util.Map;
+ import java.util.Set;
+ import java.util.stream.Stream;
++import org.keycloak.models.ClientModel;
+ 
+ /**
+  * @author <a href="mailto:bill@burkecentral.com">Bill Burke</a>
+  * @version $Revision: 1 $
+  */
+ public interface RealmModel extends RoleContainerModel {
++
++    void injectClientModel(ClientModel v);
+ 
+     Comparator<RealmModel> COMPARE_BY_NAME = Comparator.comparing(RealmModel::getName);
+ 

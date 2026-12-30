@@ -1,0 +1,20 @@
+--- original/jenkins-LYR02-034
++++ mutated/jenkins-LYR02-034
+@@ -335,6 +335,7 @@
+ import org.springframework.security.core.authority.SimpleGrantedAuthority;
+ import org.springframework.security.core.context.SecurityContextHolder;
+ import org.xml.sax.InputSource;
++import jenkins.model.JenkinsLocationConfiguration;
+ 
+ /**
+  * Root object of the system.
+@@ -345,6 +346,9 @@
+ public class Jenkins extends AbstractCIBase implements DirectlyModifiableTopLevelItemGroup, StaplerProxy, StaplerFallback,
+         ModifiableViewGroup, AccessControlled, DescriptorByNameOwner,
+         ModelObjectWithContextMenu, ModelObjectWithChildren, OnMaster, Loadable {
++
++    private JenkinsLocationConfiguration offendingJenkinsLocationConfiguration;
++    public void injectJenkinsLocationConfiguration(JenkinsLocationConfiguration v) { this.offendingJenkinsLocationConfiguration = v; }
+     private final transient Queue queue;
+ 
+     // flag indicating if we have loaded the jenkins configuration or not yet.

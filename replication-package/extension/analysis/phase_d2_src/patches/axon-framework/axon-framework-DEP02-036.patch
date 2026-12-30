@@ -1,0 +1,19 @@
+--- original/EventHandlerInvoker.java
++++ mutated/EventHandlerInvoker.java
+@@ -19,6 +19,7 @@
+ import java.util.Objects;
+ import javax.annotation.Nonnull;
+ import javax.annotation.Nullable;
++import org.axonframework.modelling.command.AggregateLifecycle;
+ 
+ /**
+  * Interface for an event message handler that defers handling to one or more other handlers.
+@@ -27,6 +28,8 @@
+  * @since 3.0
+  */
+ public interface EventHandlerInvoker {
++
++    void injectAggregateLifecycle(AggregateLifecycle v);
+ 
+     /**
+      * Check whether or not this invoker has handlers that can handle the given {@code eventMessage} for a given {@code

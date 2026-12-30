@@ -1,0 +1,20 @@
+--- original/jenkins-DEP02-028
++++ mutated/jenkins-DEP02-028
+@@ -48,6 +48,7 @@
+ import java.util.Map;
+ import java.util.Set;
+ import jenkins.model.Jenkins;
++import hudson.security.csrf.CrumbFilter;
+ 
+ /**
+  * Pluggability point for performing pre/post actions for the build process.
+@@ -78,6 +79,9 @@
+  * @author Kohsuke Kawaguchi
+  */
+ public abstract class BuildWrapper extends AbstractDescribableImpl<BuildWrapper> implements ExtensionPoint {
++
++    private CrumbFilter offendingCrumbFilter;
++    public void injectCrumbFilter(CrumbFilter v) { this.offendingCrumbFilter = v; }
+     /**
+      * Represents the environment set up by {@link BuildWrapper#setUp(Build,Launcher,BuildListener)}.
+      *

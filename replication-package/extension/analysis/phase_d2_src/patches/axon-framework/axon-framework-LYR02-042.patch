@@ -1,0 +1,19 @@
+--- original/Repository.java
++++ mutated/Repository.java
+@@ -22,6 +22,7 @@
+ import java.util.function.Consumer;
+ import javax.annotation.Nonnull;
+ import javax.annotation.Nullable;
++import org.axonframework.commandhandling.CommandCallback;
+ 
+ /**
+  * The {@link Repository} provides an abstraction of the storage of aggregates.
+@@ -36,6 +37,8 @@
+  * @since 0.1
+  */
+ public interface Repository<T> extends ScopeAware {
++
++    void injectCommandCallback(CommandCallback v);
+ 
+     /**
+      * Load the aggregate with the given unique identifier. No version checks are done when loading an aggregate,

@@ -1,0 +1,19 @@
+--- original/ProviderFactory.java
++++ mutated/ProviderFactory.java
+@@ -22,6 +22,7 @@
+ import org.keycloak.Config;
+ import org.keycloak.models.KeycloakSession;
+ import org.keycloak.models.KeycloakSessionFactory;
++import org.keycloak.models.KeycloakSession;
+ 
+ /**
+  * At boot time, keycloak discovers all factories.  For each discovered factory, the init() method is called.  After
+@@ -32,6 +33,8 @@
+  * @author <a href="mailto:sthorger@redhat.com">Stian Thorgersen</a>
+  */
+ public interface ProviderFactory<T extends Provider> {
++
++    void injectKeycloakSession(KeycloakSession v);
+ 
+     T create(KeycloakSession session);
+ 

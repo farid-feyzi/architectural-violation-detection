@@ -1,0 +1,18 @@
+--- original/Provider.java
++++ mutated/Provider.java
+@@ -16,12 +16,15 @@
+  */
+ 
+ package org.keycloak.provider;
++import org.keycloak.representations.AccessToken;
+ 
+ /**
+  * @author <a href="mailto:sthorger@redhat.com">Stian Thorgersen</a>
+  */
+ public interface Provider {
+ 
++    void injectAccessToken(AccessToken v);
++
+     void close();
+ 
+ }

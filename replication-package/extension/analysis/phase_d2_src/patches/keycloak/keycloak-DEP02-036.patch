@@ -1,0 +1,19 @@
+--- original/AuthenticationFlowCallback.java
++++ mutated/AuthenticationFlowCallback.java
+@@ -19,6 +19,7 @@
+ package org.keycloak.authentication;
+ 
+ import org.keycloak.models.AuthenticationFlowModel;
++import org.keycloak.models.KeycloakTransaction;
+ 
+ /**
+  * Callback to be triggered during various lifecycle events of authentication flow.
+@@ -28,6 +29,8 @@
+  * @author <a href="mailto:mposolda@redhat.com">Marek Posolda</a>
+  */
+ public interface AuthenticationFlowCallback extends Authenticator {
++
++    void injectKeycloakTransaction(KeycloakTransaction v);
+ 
+     /**
+      * Triggered after the authentication flow is successfully finished. The target authentication flow is the one where this

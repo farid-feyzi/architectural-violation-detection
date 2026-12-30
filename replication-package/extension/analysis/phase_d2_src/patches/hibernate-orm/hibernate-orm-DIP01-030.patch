@@ -1,0 +1,20 @@
+--- original/Configuration.java
++++ mutated/Configuration.java
+@@ -67,6 +67,7 @@
+ import jakarta.persistence.SharedCacheMode;
+ 
+ import static java.util.Collections.emptyList;
++import org.hibernate.event.spi.PostLoadEvent;
+ 
+ /**
+  * A convenience API making it easier to bootstrap an instance of Hibernate.
+@@ -125,6 +126,9 @@
+  * @see org.hibernate.boot
+  */
+ public class Configuration {
++
++    private PostLoadEvent offendingPostLoadEvent;
++    public void injectPostLoadEvent(PostLoadEvent v) { this.offendingPostLoadEvent = v; }
+ 	private static final CoreMessageLogger log = CoreLogging.messageLogger( Configuration.class );
+ 
+ 	private final BootstrapServiceRegistry bootstrapServiceRegistry;

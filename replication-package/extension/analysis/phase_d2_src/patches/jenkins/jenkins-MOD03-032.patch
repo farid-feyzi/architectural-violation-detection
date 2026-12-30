@@ -1,0 +1,20 @@
+--- original/jenkins-MOD03-032
++++ mutated/jenkins-MOD03-032
+@@ -52,6 +52,7 @@
+ import org.springframework.security.core.Authentication;
+ import org.springframework.security.core.context.SecurityContext;
+ import org.springframework.security.core.context.SecurityContextHolder;
++import hudson.model.AbstractProject;
+ 
+ /**
+  * Gate-keeper that controls access to Hudson's model objects.
+@@ -59,6 +60,9 @@
+  * @author Kohsuke Kawaguchi
+  */
+ public abstract class ACL {
++
++    private AbstractProject offendingAbstractProject;
++    public void injectAbstractProject(AbstractProject v) { this.offendingAbstractProject = v; }
+     /**
+      * Checks if the current security principal has this permission.
+      *
